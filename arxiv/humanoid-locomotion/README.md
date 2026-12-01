@@ -1,9 +1,22 @@
 ## Humanoid & Locomotion
 
-### Updated on 2026.11.30
+### Updated on 2026.12.01
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-11-29**|**A Water-Hydraulic, Electronics-Free Robotic Hand for Remote Manipulation with Adjustable Transmission-path Compliance**|Yuki Nakamura et.al.|[2611.39716v1](http://arxiv.org/abs/2611.39716v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39716)|
+|**2026-11-29**|**$\nabla$ PO: Ultra-Efficient Policy Optimization Through Environment Gradients**|Weyl Lu et.al.|[2611.39503v1](http://arxiv.org/abs/2611.39503v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39503)|
+|**2026-11-29**|**Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids**|Wenshuo Chen et.al.|[2611.39480v1](http://arxiv.org/abs/2611.39480v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39480)|
+|**2026-11-29**|**Online World-Model-Boosted Planning for Multi-Agent Quadruped Soccer**|Hanzhong Zhong et.al.|[2611.39423v1](http://arxiv.org/abs/2611.39423v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39423)|
+|**2026-11-29**|**A Multi-Level Multimodal Dialogue System for Humanoid Robots**|Yifan Shen et.al.|[2611.39407v1](http://arxiv.org/abs/2611.39407v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39407)|
+|**2026-11-29**|**Intent-Aware Whole-Body Coordination for Human-Humanoid Collaborative Transport**|Zhiyuan Song et.al.|[2611.39356v1](http://arxiv.org/abs/2611.39356v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39356)|
+|**2026-11-29**|**ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video**|Junli Ren et.al.|[2611.39194v1](http://arxiv.org/abs/2611.39194v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39194)|
+|**2026-11-28**|**Subterra: An Open-Source Validated Benchmark for GNSS-Denied Tunnel Navigation**|Abhishek Seetharamu et.al.|[2611.38817v1](http://arxiv.org/abs/2611.38817v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38817)|
+|**2026-11-28**|**ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment**|Jamie et.al.|[2611.38651v1](http://arxiv.org/abs/2611.38651v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38651)|
+|**2026-11-28**|**FMP: Flow-Matching Motion Prior for Humanoid Control**|Jin Cheng et.al.|[2611.38630v1](http://arxiv.org/abs/2611.38630v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38630)|
+|**2026-11-28**|**GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding**|Leo Fung et.al.|[2611.38624v1](http://arxiv.org/abs/2611.38624v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38624)|
+|**2026-11-28**|**Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids**|Jeonghyeon Kim et.al.|[2611.38538v1](http://arxiv.org/abs/2611.38538v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38538)|
+|**2026-11-27**|**AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations**|Yashuai Yan et.al.|[2611.38331v1](http://arxiv.org/abs/2611.38331v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38331)|
 |**2026-11-27**|**ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision**|Cao Zhuo et.al.|[2611.37854v1](http://arxiv.org/abs/2611.37854v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37854)|
 |**2026-11-27**|**Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots**|Haihong Hao et.al.|[2611.37799v1](http://arxiv.org/abs/2611.37799v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37799)|
 |**2026-11-27**|**What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience**|Jintao Kong et.al.|[2611.37301v1](http://arxiv.org/abs/2611.37301v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37301)|
@@ -29,17 +42,17 @@
 |**2026-11-26**|**LocoSusp: Learning Virtual Suspension for Stable Wheeled-Legged Mobile Platforms**|Yongen Zhao et.al.|[2611.35623v1](http://arxiv.org/abs/2611.35623v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35623)|
 |**2026-11-25**|**A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth**|Ana Gómez-Espinosa et.al.|[2611.35334v1](http://arxiv.org/abs/2611.35334v1)|[link](https://github.com/MOLAorg/mvsim_lio_benchmark)|[αX↑0](https://alphaxiv.org/abs/2611.35334)|
 |**2026-11-25**|**VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction**|Jinxian Zhou et.al.|[2611.35328v1](http://arxiv.org/abs/2611.35328v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35328)|
-|**2026-11-25**|**FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation**|Yujia Zeng et.al.|[2611.34884v1](http://arxiv.org/abs/2611.34884v1)|null|[αX↑4](https://alphaxiv.org/abs/2611.34884)|
+|**2026-11-25**|**FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation**|Yujia Zeng et.al.|[2611.34884v1](http://arxiv.org/abs/2611.34884v1)|null|[αX↑5](https://alphaxiv.org/abs/2611.34884)|
 |**2026-11-25**|**$μ$ MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation**|Devesh Nath et.al.|[2611.34597v1](http://arxiv.org/abs/2611.34597v1)|[link](https://github.com/trustworthyrobotics/microMPC)|[αX↑1](https://alphaxiv.org/abs/2611.34597)|
 |**2026-11-25**|**Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain**|Yinglei Zhu et.al.|[2611.34569v1](http://arxiv.org/abs/2611.34569v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.34569)|
 |**2026-11-25**|**AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing**|Shuai Yuan et.al.|[2611.34519v1](http://arxiv.org/abs/2611.34519v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.34519)|
-|**2026-11-25**|**HoloBrain-0.5 Technical Report**|Xuewu Lin et.al.|[2611.34449v1](http://arxiv.org/abs/2611.34449v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.34449)|
+|**2026-11-25**|**HoloBrain-0.5 Technical Report**|Xuewu Lin et.al.|[2611.34449v1](http://arxiv.org/abs/2611.34449v1)|null|[αX↑3](https://alphaxiv.org/abs/2611.34449)|
 |**2026-11-25**|**Autonomous Vineyard Exploration using LiDAR Sensing: A Field Evaluation on Legged-Wheeled Quadruped Robot**|Spencer Sweeney et.al.|[2611.34246v1](http://arxiv.org/abs/2611.34246v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.34246)|
 |**2026-11-25**|**CoTAMP: Cooperative Task and Motion Planning for Quadruped Robots with Large Language Models**|Woojin Kim et.al.|[2611.33911v1](http://arxiv.org/abs/2611.33911v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.33911)|
-|**2026-11-25**|**Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid**|Rikuto Hidaka et.al.|[2611.33828v1](http://arxiv.org/abs/2611.33828v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.33828)|
+|**2026-11-25**|**Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid**|Rikuto Hidaka et.al.|[2611.33828v1](http://arxiv.org/abs/2611.33828v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.33828)|
 |**2026-11-25**|**A general-purpose safe manipulator planning framework for diverse environments without retraining**|Mingkang Long et.al.|[2611.33721v1](http://arxiv.org/abs/2611.33721v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.33721)|
 |**2026-11-24**|**An Adversarial Multi-Agent Pursuit Game for Locomotor Agility Pretraining**|Nathan A. C. Hogg et.al.|[2611.33407v1](http://arxiv.org/abs/2611.33407v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.33407)|
-|**2026-11-24**|**DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking**|Chaoyue Xing et.al.|[2611.32944v1](http://arxiv.org/abs/2611.32944v1)|null|[αX↑3](https://alphaxiv.org/abs/2611.32944)|
+|**2026-11-24**|**DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking**|Chaoyue Xing et.al.|[2611.32944v1](http://arxiv.org/abs/2611.32944v1)|null|[αX↑5](https://alphaxiv.org/abs/2611.32944)|
 |**2026-11-25**|**DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models**|Sichen Wu et.al.|[2611.32665v2](http://arxiv.org/abs/2611.32665v2)|null|[αX↑1](https://alphaxiv.org/abs/2611.32665)|
 |**2026-11-24**|**BARE: Body-Aware Reflexive Evasion for Humanoid Robots**|Zihao Li et.al.|[2611.32642v1](http://arxiv.org/abs/2611.32642v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.32642)|
 |**2026-11-24**|**AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System**|Kuan Xu et.al.|[2611.32523v1](http://arxiv.org/abs/2611.32523v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.32523)|
@@ -51,8 +64,8 @@
 |**2026-11-23**|**CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors**|Lijun Han et.al.|[2611.30449v1](http://arxiv.org/abs/2611.30449v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.30449)|
 |**2026-11-23**|**Value function based Reward shaping for safety in quadrupeds**|Janani S K et.al.|[2611.30133v1](http://arxiv.org/abs/2611.30133v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.30133)|
 |**2026-11-23**|**PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation**|Yulun Zhuang et.al.|[2611.30077v1](http://arxiv.org/abs/2611.30077v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.30077)|
-|**2026-11-24**|**SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems**|Jiarui Guo et.al.|[2611.29912v2](http://arxiv.org/abs/2611.29912v2)|null|[αX↑4](https://alphaxiv.org/abs/2611.29912)|
-|**2026-11-23**|**Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control**|Yue Huang et.al.|[2611.29897v1](http://arxiv.org/abs/2611.29897v1)|[link](https://github.com/AIGeeksGroup/MotionMamba2.0)|[🤗👍227](https://huggingface.co/papers/2611.29897) [αX↑1](https://alphaxiv.org/abs/2611.29897)|
+|**2026-11-24**|**SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems**|Jiarui Guo et.al.|[2611.29912v2](http://arxiv.org/abs/2611.29912v2)|null|[αX↑5](https://alphaxiv.org/abs/2611.29912)|
+|**2026-11-23**|**Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control**|Yue Huang et.al.|[2611.29897v1](http://arxiv.org/abs/2611.29897v1)|[link](https://github.com/AIGeeksGroup/MotionMamba2.0)|[🤗👍232](https://huggingface.co/papers/2611.29897) [αX↑2](https://alphaxiv.org/abs/2611.29897)|
 |**2026-11-23**|**Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education**|Zelin Shen et.al.|[2611.29868v1](http://arxiv.org/abs/2611.29868v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.29868)|
 |**2026-11-22**|**Into My Arms: Structured reinforcement learning for autonomous transport of objects and humans**|Elle Miller et.al.|[2611.29771v1](http://arxiv.org/abs/2611.29771v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.29771)|
 |**2026-11-22**|**CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments**|Wenjie Lin et.al.|[2611.29749v1](http://arxiv.org/abs/2611.29749v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.29749)|
@@ -61,7 +74,7 @@
 |**2026-11-20**|**Humanoid robots for safety-critical electrical switching: A perception-informed runtime constraint filter**|Songyang Liu et.al.|[2611.27845v1](http://arxiv.org/abs/2611.27845v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.27845)|
 |**2026-11-27**|**Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking**|Xuzhe Dang et.al.|[2611.27648v2](http://arxiv.org/abs/2611.27648v2)|[link](https://github.com/XZDang13/trustmimic)|[αX↑0](https://alphaxiv.org/abs/2611.27648)|
 |**2026-11-20**|**S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals**|Kun Yang et.al.|[2611.27552v1](http://arxiv.org/abs/2611.27552v1)|null|[αX↑4](https://alphaxiv.org/abs/2611.27552)|
-|**2026-11-20**|**NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation**|Guangzhao Dai et.al.|[2611.27499v1](http://arxiv.org/abs/2611.27499v1)|null|[αX↑5](https://alphaxiv.org/abs/2611.27499)|
+|**2026-11-20**|**NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation**|Guangzhao Dai et.al.|[2611.27499v1](http://arxiv.org/abs/2611.27499v1)|null|[αX↑6](https://alphaxiv.org/abs/2611.27499)|
 |**2026-11-20**|**AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control**|Qianxing Li et.al.|[2611.27397v1](http://arxiv.org/abs/2611.27397v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.27397)|
 |**2026-11-20**|**Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers**|S K Swaminathan et.al.|[2611.27338v1](http://arxiv.org/abs/2611.27338v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.27338)|
 |**2026-11-24**|**HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots**|Jinlin Gan et.al.|[2611.27181v2](http://arxiv.org/abs/2611.27181v2)|null|[αX↑1](https://alphaxiv.org/abs/2611.27181)|
@@ -89,7 +102,7 @@
 |**2026-11-17**|**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**|Lechen Zhang et.al.|[2611.22713v1](http://arxiv.org/abs/2611.22713v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.22713)|
 |**2026-11-17**|**Learning Accurate End-Effector Trajectory Tracking with Inertial Feedback for a Quadruped Manipulator**|Dohyeon Kim et.al.|[2611.22695v1](http://arxiv.org/abs/2611.22695v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.22695)|
 |**2026-11-17**|**Autonomous Track Racing with a Commercially Available Humanoid: System Design and Real-World Deployment**|Koki Inami et.al.|[2611.22445v1](http://arxiv.org/abs/2611.22445v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.22445)|
-|**2026-11-18**|**Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration**|Ting-Hsuan Chen et.al.|[2611.22275v2](http://arxiv.org/abs/2611.22275v2)|[link](https://github.com/heaveho-humanoid/Heave-Ho)|[🤗👍23](https://huggingface.co/papers/2611.22275) [αX↑4](https://alphaxiv.org/abs/2611.22275)|
+|**2026-11-18**|**Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration**|Ting-Hsuan Chen et.al.|[2611.22275v2](http://arxiv.org/abs/2611.22275v2)|[link](https://github.com/heaveho-humanoid/Heave-Ho)|[🤗👍24](https://huggingface.co/papers/2611.22275) [αX↑4](https://alphaxiv.org/abs/2611.22275)|
 |**2026-11-17**|**ALERT: Extending Humanoid Motion Trackers with a General and Lightweight Human Avoidance Pipeline**|Zhaoyang Li et.al.|[2611.22258v1](http://arxiv.org/abs/2611.22258v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.22258)|
 |**2026-11-17**|**From Temperature-Limited to Battery-Limited Legged Locomotion**|Raphaël Ségas et.al.|[2611.22231v1](http://arxiv.org/abs/2611.22231v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.22231)|
 |**2026-11-16**|**ROSE: A Shared Cross-Embodiment Facial-Motion Latent Space for Humanoid Robot Expression**|Yongji Fu et.al.|[2611.20950v1](http://arxiv.org/abs/2611.20950v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.20950)|

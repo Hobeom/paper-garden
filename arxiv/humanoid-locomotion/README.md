@@ -1,6 +1,6 @@
 ## Humanoid & Locomotion
 
-### Updated on 2026.12.04
+### Updated on 2026.12.05
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -680,6 +680,7 @@
 |**2026-06-06**|**Ego-Pi: VLA Fine-Tuning for Ego-Centric Human and Robot Data**|Ji Woong Kim et.al.|[2606.08107v1](http://arxiv.org/abs/2606.08107v1)|null|[αX↑64](https://alphaxiv.org/abs/2606.08107)|
 |**2026-09-29**|**HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers**|Lizhi Yang et.al.|[2606.06493v4](http://arxiv.org/abs/2606.06493v4)|null|[αX↑28](https://alphaxiv.org/abs/2606.06493)|
 |**2026-09-24**|**TAGA: Terrain-aware Active Gaze Learning for Generalizable Agile Humanoid Locomotion**|Peizhuo Li et.al.|[2606.05880v2](http://arxiv.org/abs/2606.05880v2)|null|[αX↑37](https://alphaxiv.org/abs/2606.05880)|
+|**2026-06-04**|**Accelerating and Scaling MPC-Guided Reinforcement Learning for Humanoid Locomotion and Manipulation**|Junheng Li et.al.|[2606.05687v1](http://arxiv.org/abs/2606.05687v1)|[link](https://github.com/junhengl/mpc-rl)|[αX↑30](https://alphaxiv.org/abs/2606.05687)|
 |**2026-10-03**|**Flash-WAM: Modality-Aware Distillation for World Action Models**|Arman Akbari et.al.|[2606.05254v2](http://arxiv.org/abs/2606.05254v2)|[link](https://github.com/Arman-Akbari/FlashWAM)|[🤗👍7](https://huggingface.co/papers/2606.05254) [αX↑92](https://alphaxiv.org/abs/2606.05254)|
 |**2026-06-03**|**GRAIL: Generating Humanoid Loco-Manipulation from 3D Assets and Video Priors**|Tianyi Xie et.al.|[2606.05160v1](http://arxiv.org/abs/2606.05160v1)|[link](https://github.com/NVlabs/GRAIL)|[🤗👍8](https://huggingface.co/papers/2606.05160) [αX↑64](https://alphaxiv.org/abs/2606.05160)|
 |**2026-06-02**|**Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking**|Zekun Qi et.al.|[2606.03985v1](http://arxiv.org/abs/2606.03985v1)|[link](https://github.com/GalaxyGeneralRobotics/Humanoid-GPT)|[🤗👍41](https://huggingface.co/papers/2606.03985) [αX↑82](https://alphaxiv.org/abs/2606.03985)|
@@ -724,6 +725,7 @@
 |**2026-01-14**|**Learning Whole-Body Human-Humanoid Interaction from Human-Human Demonstrations**|Wei-Jin Huang et.al.|[2601.09518v1](http://arxiv.org/abs/2601.09518v1)|null|[αX↑29](https://alphaxiv.org/abs/2601.09518)|
 |**2026-09-07**|**Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding**|Chong Zhang et.al.|[2601.08485v3](http://arxiv.org/abs/2601.08485v3)|[link](https://github.com/Kitjesen/ame2)|[αX↑46](https://alphaxiv.org/abs/2601.08485)|
 |**2026-10-13**|**Hiking in the Wild: A Scalable Perceptive Parkour Framework for Humanoids**|Shaoting Zhu et.al.|[2601.07718v2](http://arxiv.org/abs/2601.07718v2)|[link](https://github.com/project-instinct/InstinctLab)|[αX↑52](https://alphaxiv.org/abs/2601.07718)|
+|**2026-01-09**|**Walk the PLANC: Physics-Guided RL for Agile Humanoid Locomotion on Constrained Footholds**|Min Dai et.al.|[2601.06286v1](http://arxiv.org/abs/2601.06286v1)|[link](https://github.com/Zolkin1/robot_rl)|[αX↑19](https://alphaxiv.org/abs/2601.06286)|
 |**2026-01-07**|**PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation**|Wenlong Huang et.al.|[2601.03782v1](http://arxiv.org/abs/2601.03782v1)|[link](https://github.com/huangwl18/PointWorld)|[αX↑181](https://alphaxiv.org/abs/2601.03782)|
 |**2026-08-29**|**RoboMirror: Understand Before You Imitate for Video to Humanoid Locomotion**|Zhe Li et.al.|[2512.23649v5](http://arxiv.org/abs/2512.23649v5)|[link](https://github.com/eliahuhorwitz/Academic-project-page-template)|[αX↑29](https://alphaxiv.org/abs/2512.23649)|
 |**2026-02-09**|**CHIP: Adaptive Compliance for Humanoid Control through Hindsight Perturbation**|Sirui Chen et.al.|[2512.14689v2](http://arxiv.org/abs/2512.14689v2)|null|[αX↑38](https://alphaxiv.org/abs/2512.14689)|

@@ -1,6 +1,6 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.04
+### Updated on 2026.12.05
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -457,6 +457,7 @@
 |**2026-06-17**|**Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation**|Jie Zhang et.al.|[2606.17030v3](http://arxiv.org/abs/2606.17030v3)|null|[🤗👍47](https://huggingface.co/papers/2606.17030) [αX↑301](https://alphaxiv.org/abs/2606.17030)|
 |**2026-06-05**|**Think Like a Pilot: Fine-Grained Long-Horizon UAV Navigation**|Xiangyi Zheng et.al.|[2606.06836v1](http://arxiv.org/abs/2606.06836v1)|[link](https://github.com/buaa-colalab/FLIGHT)|[αX↑12](https://alphaxiv.org/abs/2606.06836)|
 |**2026-06-09**|**Discrete-WAM: Unified Discrete Vision-Action Token Editing for World-Policy Learning**|Ziyang Yao et.al.|[2606.05645v2](http://arxiv.org/abs/2606.05645v2)|null|[🤗👍2](https://huggingface.co/papers/2606.05645) [αX↑31](https://alphaxiv.org/abs/2606.05645)|
+|**2026-06-02**|**GN0: Toward a Unified Paradigm for Generation, Evaluation, and Policy Learning in Visual-Language Navigation**|Xinhai Li et.al.|[2606.03682v1](http://arxiv.org/abs/2606.03682v1)|null|[αX↑17](https://alphaxiv.org/abs/2606.03682)|
 |**2026-11-12**|**NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation**|Aarti Basant et.al.|[2606.03159v4](http://arxiv.org/abs/2606.03159v4)|[link](https://github.com/nv-tlabs/omni-dreams)|[🤗👍23](https://huggingface.co/papers/2606.03159) [αX↑90](https://alphaxiv.org/abs/2606.03159)|
 |**2026-05-31**|**Towards Interactive Video World Modeling: Frontiers, Challenges, Benchmarks, and Future Trends**|Jiuming Liu et.al.|[2606.01164v1](http://arxiv.org/abs/2606.01164v1)|[link](https://github.com/liujiuming123/Awesome-Interactive-World-Model)|[αX↑28](https://alphaxiv.org/abs/2606.01164)|
 |**2026-10-06**|**StressDream: Steering Video World Models for Robust Policy Evaluation and Improvement**|Junwon Seo et.al.|[2606.00267v2](http://arxiv.org/abs/2606.00267v2)|[link](https://github.com/CMU-IntentLab/StressDream)|[🤗👍2](https://huggingface.co/papers/2606.00267) [αX↑17](https://alphaxiv.org/abs/2606.00267)|

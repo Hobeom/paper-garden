@@ -1,6 +1,6 @@
 ## Robot & Agent
 
-### Updated on 2026.12.04
+### Updated on 2026.12.05
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -1489,6 +1489,7 @@
 |**2026-06-02**|**PerceptTwin: Semantic Scene Reconstruction for Iterative LLM Planning and Verification**|Charlie Gauthier et.al.|[2606.04226v1](http://arxiv.org/abs/2606.04226v1)|[link](https://github.com/SLAM-Handbook-contributors/slam-handbook-public-release)|[αX↑3](https://alphaxiv.org/abs/2606.04226)|
 |**2026-06-02**|**Denoising Tells When to Replan: Denoising-Variance Adaptive Chunking for Flow-Based Robot Policies**|Xiangdong Feng et.al.|[2606.03847v1](http://arxiv.org/abs/2606.03847v1)|null|[αX↑8](https://alphaxiv.org/abs/2606.03847)|
 |**2026-06-02**|**Same Weights, Different Robot: A Deployment Safety View of VLA Policies**|Jianwei Tai et.al.|[2606.03724v1](http://arxiv.org/abs/2606.03724v1)|null|[αX↑2](https://alphaxiv.org/abs/2606.03724)|
+|**2026-06-02**|**GN0: Toward a Unified Paradigm for Generation, Evaluation, and Policy Learning in Visual-Language Navigation**|Xinhai Li et.al.|[2606.03682v1](http://arxiv.org/abs/2606.03682v1)|null|[αX↑17](https://alphaxiv.org/abs/2606.03682)|
 |**2026-06-03**|**A 3D Isovist World Model -- Revealing a City's Unseen Geometry and Its Emergent Cross-City Signature**|Xuhui Lin et.al.|[2606.03609v2](http://arxiv.org/abs/2606.03609v2)|null|[αX↑2](https://alphaxiv.org/abs/2606.03609)|
 |**2026-06-02**|**NVIDIA Isaac Sim: Enabling Scalable, GPU-Accelerated Simulation for Robotics**|Sicong Gao et.al.|[2606.03551v1](http://arxiv.org/abs/2606.03551v1)|null|[αX↑7](https://alphaxiv.org/abs/2606.03551)|
 |**2026-06-02**|**eMEM: A Hybrid Spatio-Temporal Memory System For Embodied Agents**|A. Haroon Rasheed et.al.|[2606.03374v1](http://arxiv.org/abs/2606.03374v1)|null|[αX↑2](https://alphaxiv.org/abs/2606.03374)|

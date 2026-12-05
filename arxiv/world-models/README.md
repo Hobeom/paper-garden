@@ -1,6 +1,6 @@
 ## World Models
 
-### Updated on 2026.12.04
+### Updated on 2026.12.05
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -138,6 +138,7 @@
 |**2026-11-30**|**AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly**|Lian Fu et.al.|[2611.40798v1](http://arxiv.org/abs/2611.40798v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.40798)|
 |**2026-11-30**|**Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models**|Jingyu Hu et.al.|[2611.40749v1](http://arxiv.org/abs/2611.40749v1)|[link](https://github.com/AIGeeksGroup/Code2RSI)|[αX↑0](https://alphaxiv.org/abs/2611.40749)|
 |**2026-11-30**|**Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution**|Huanlin Gao et.al.|[2611.40667v1](http://arxiv.org/abs/2611.40667v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.40667)|
+|**2026-11-30**|**A Unified View of Distribution Shift in Machine Learning: From Classical Foundations to Foundation Models**|Behraj Khan et.al.|[2611.40336v1](http://arxiv.org/abs/2611.40336v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.40336)|
 |**2026-11-29**|**OPUS: Selective reuse in continual learning of scientific field operators**|Samrendra Roy et.al.|[2611.39817v1](http://arxiv.org/abs/2611.39817v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39817)|
 |**2026-11-29**|**Persistence Floors: What Copying the Last Frame Already Scores in World-Model Evaluation**|Michael Surazhsky et.al.|[2611.39709v1](http://arxiv.org/abs/2611.39709v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39709)|
 |**2026-11-29**|**AWAM-0: Agentic World Action Model for Embodied Intelligence**|Ruiqi Song et.al.|[2611.39553v1](http://arxiv.org/abs/2611.39553v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39553)|

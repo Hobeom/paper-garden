@@ -1,6 +1,6 @@
 ## World Models
 
-### Updated on 2026.12.05
+### Updated on 2026.12.06
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -41,13 +41,13 @@
 |**2026-12-02**|**Synchro: Learning a Unified Video World Model with View-Time Autoregression**|Zun Wang et.al.|[2612.04228v1](http://arxiv.org/abs/2612.04228v1)|null|[🤗👍13](https://huggingface.co/papers/2612.04228) [αX↑1](https://alphaxiv.org/abs/2612.04228)|
 |**2026-12-02**|**DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?**|Rohan Nagabhirava et.al.|[2612.04225v1](http://arxiv.org/abs/2612.04225v1)|[link](https://github.com/intelligent-control-lab/DoomShift)|[αX↑0](https://alphaxiv.org/abs/2612.04225)|
 |**2026-12-02**|**Competing Event World Models: Autoregressive Generation Under Interventions on When and What to Do**|Yoav Wald et.al.|[2612.04199v1](http://arxiv.org/abs/2612.04199v1)|[link](https://github.com/rajesh-lab/competing-event-models)|[αX↑0](https://alphaxiv.org/abs/2612.04199)|
-|**2026-12-02**|**Fast and Adaptive Visual Memory for Video and World Models**|Liyuan Zhu et.al.|[2612.04174v1](http://arxiv.org/abs/2612.04174v1)|null|[🤗👍5](https://huggingface.co/papers/2612.04174) [αX↑11](https://alphaxiv.org/abs/2612.04174)|
-|**2026-12-02**|**Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models**|Jinhao Li et.al.|[2612.04158v1](http://arxiv.org/abs/2612.04158v1)|[link](https://github.com/SWF-hao/LAPA)|[αX↑0](https://alphaxiv.org/abs/2612.04158)|
+|**2026-12-02**|**Fast and Adaptive Visual Memory for Video and World Models**|Liyuan Zhu et.al.|[2612.04174v1](http://arxiv.org/abs/2612.04174v1)|null|[🤗👍5](https://huggingface.co/papers/2612.04174) [αX↑13](https://alphaxiv.org/abs/2612.04174)|
+|**2026-12-02**|**Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models**|Jinhao Li et.al.|[2612.04158v1](http://arxiv.org/abs/2612.04158v1)|[link](https://github.com/SWF-hao/LAPA)|[αX↑1](https://alphaxiv.org/abs/2612.04158)|
 |**2026-12-02**|**Behavioral Hijacking of World Models**|Shaoyang Zhang et.al.|[2612.04135v1](http://arxiv.org/abs/2612.04135v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.04135)|
 |**2026-12-02**|**JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback**|Qingchen Xie et.al.|[2612.04116v1](http://arxiv.org/abs/2612.04116v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04116)|
 |**2026-12-02**|**SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation**|Zhen Li et.al.|[2612.04110v1](http://arxiv.org/abs/2612.04110v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04110)|
 |**2026-12-02**|**PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos**|Changjing Liu et.al.|[2612.04049v1](http://arxiv.org/abs/2612.04049v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04049)|
-|**2026-12-02**|**CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models**|Hengjie Xie et.al.|[2612.03945v1](http://arxiv.org/abs/2612.03945v1)|[link](https://github.com/Nihe404/CALICO)|[αX↑48](https://alphaxiv.org/abs/2612.03945)|
+|**2026-12-02**|**CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models**|Hengjie Xie et.al.|[2612.03945v1](http://arxiv.org/abs/2612.03945v1)|[link](https://github.com/Nihe404/CALICO)|[αX↑51](https://alphaxiv.org/abs/2612.03945)|
 |**2026-12-02**|**Learning over Imagined Observations for N-Agent Ad Hoc Teamwork**|Felipe Procaci Kestelman et.al.|[2612.03884v1](http://arxiv.org/abs/2612.03884v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03884)|
 |**2026-12-02**|**MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models**|Zhiyuan Zhang et.al.|[2612.03795v1](http://arxiv.org/abs/2612.03795v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03795)|
 |**2026-12-02**|**DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation**|Tianle Chen et.al.|[2612.03708v1](http://arxiv.org/abs/2612.03708v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03708)|
@@ -63,7 +63,7 @@
 |**2026-12-02**|**CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models**|Kensuke Nakamura et.al.|[2612.03058v1](http://arxiv.org/abs/2612.03058v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03058)|
 |**2026-12-02**|**CONMAN: Steering LLM Agent Actions via Contrastive World Model Manipulation**|Haoyu He et.al.|[2612.03051v1](http://arxiv.org/abs/2612.03051v1)|[link](https://github.com/Jacobhhy/conman)|[αX↑0](https://alphaxiv.org/abs/2612.03051)|
 |**2026-12-02**|**RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos**|Jiayi Wu et.al.|[2612.03019v1](http://arxiv.org/abs/2612.03019v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03019)|
-|**2026-12-02**|**To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment**|Shengyuan Wang et.al.|[2612.03011v1](http://arxiv.org/abs/2612.03011v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03011)|
+|**2026-12-02**|**To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment**|Shengyuan Wang et.al.|[2612.03011v1](http://arxiv.org/abs/2612.03011v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03011)|
 |**2026-12-02**|**EnterCity: Observation-Grounded Generation of Enterable Cities with Shared BIM Interfaces**|Jiahui Sun et.al.|[2612.02984v1](http://arxiv.org/abs/2612.02984v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.02984)|
 |**2026-12-02**|**UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory**|Xiyao Deng et.al.|[2612.02942v1](http://arxiv.org/abs/2612.02942v1)|[link](https://github.com/YeyingLab/UnboundRun)|[🤗👍8](https://huggingface.co/papers/2612.02942) [αX↑0](https://alphaxiv.org/abs/2612.02942)|
 |**2026-12-01**|**Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions**|Fangzhou Lin et.al.|[2612.02901v1](http://arxiv.org/abs/2612.02901v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.02901)|
@@ -75,7 +75,7 @@
 |**2026-12-01**|**AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling**|Jianqiang Xiao et.al.|[2612.01672v1](http://arxiv.org/abs/2612.01672v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01672)|
 |**2026-12-01**|**World Models on Segmentation Features enable Mask-Guided Planning**|Lorenzo Bianchi et.al.|[2612.01651v1](http://arxiv.org/abs/2612.01651v1)|[link](https://github.com/lorebianchi98/SAM-WM)|[αX↑0](https://alphaxiv.org/abs/2612.01651)|
 |**2026-12-01**|**ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models**|Guo An et.al.|[2612.01530v1](http://arxiv.org/abs/2612.01530v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01530)|
-|**2026-12-01**|**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**|Junbin Xie et.al.|[2612.01411v1](http://arxiv.org/abs/2612.01411v1)|[link](https://github.com/simple-icons/simple-icons)|[αX↑0](https://alphaxiv.org/abs/2612.01411)|
+|**2026-12-01**|**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**|Junbin Xie et.al.|[2612.01411v1](http://arxiv.org/abs/2612.01411v1)|[link](https://github.com/simple-icons/simple-icons)|[αX↑2](https://alphaxiv.org/abs/2612.01411)|
 |**2026-12-01**|**CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning & Shared World Modeling**|Anirudhh Ramesh et.al.|[2612.01376v1](http://arxiv.org/abs/2612.01376v1)|[link](https://github.com/AnirudhhRamesh/CounterStrike-Dataset)|[αX↑1](https://alphaxiv.org/abs/2612.01376)|
 |**2026-12-01**|**Code World Models: Architectures, Capabilities, and Evaluation**|Yuqi Li et.al.|[2612.01249v1](http://arxiv.org/abs/2612.01249v1)|[link](https://github.com/jettbrains/-L-)|[αX↑0](https://alphaxiv.org/abs/2612.01249)|
 |**2026-12-01**|**ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts**|Xu-Jing Ye et.al.|[2612.01237v1](http://arxiv.org/abs/2612.01237v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01237)|
@@ -84,7 +84,7 @@
 |**2026-12-01**|**Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models**|Xijun Wang et.al.|[2612.01206v1](http://arxiv.org/abs/2612.01206v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.01206)|
 |**2026-12-01**|**FastCWM: Streaming Code World Models That Learn from Their Own Renders**|Hao Wu et.al.|[2612.01144v1](http://arxiv.org/abs/2612.01144v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01144)|
 |**2026-12-01**|**DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models**|Dongting Li et.al.|[2612.01123v1](http://arxiv.org/abs/2612.01123v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01123)|
-|**2026-12-01**|**Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents**|Shan You et.al.|[2612.00978v1](http://arxiv.org/abs/2612.00978v1)|[link](https://github.com/kairos-agi)|[αX↑3](https://alphaxiv.org/abs/2612.00978)|
+|**2026-12-01**|**Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents**|Shan You et.al.|[2612.00978v1](http://arxiv.org/abs/2612.00978v1)|[link](https://github.com/kairos-agi)|[αX↑4](https://alphaxiv.org/abs/2612.00978)|
 |**2026-12-03**|**WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image**|Lifu Wei et.al.|[2612.00969v2](http://arxiv.org/abs/2612.00969v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.00969)|
 |**2026-12-01**|**DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation**|Yuheng Zhao et.al.|[2612.00916v1](http://arxiv.org/abs/2612.00916v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.00916)|
 |**2026-12-01**|**Retail Merchandise Planning using Reinforcement Learning**|Ankur Verma et.al.|[2612.00913v1](http://arxiv.org/abs/2612.00913v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.00913)|
@@ -92,7 +92,7 @@
 |**2026-12-01**|**What do elite plans tell us? Matched controls for visual world-model planning**|Alexandre Cassimiro Andreani et.al.|[2612.00814v1](http://arxiv.org/abs/2612.00814v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00814)|
 |**2026-12-01**|**World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents**|Bo Shen et.al.|[2612.00802v1](http://arxiv.org/abs/2612.00802v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00802)|
 |**2026-12-01**|**EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning**|Kanglin Ning et.al.|[2612.00716v1](http://arxiv.org/abs/2612.00716v1)|[link](https://github.com/EmiyaNing/EvoGauss)|[αX↑1](https://alphaxiv.org/abs/2612.00716)|
-|**2026-12-01**|**ReKAP: Residual Koopman Adaptation of Pretrained World Models**|Yinhong Qin et.al.|[2612.00711v1](http://arxiv.org/abs/2612.00711v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00711)|
+|**2026-12-01**|**ReKAP: Residual Koopman Adaptation of Pretrained World Models**|Yinhong Qin et.al.|[2612.00711v1](http://arxiv.org/abs/2612.00711v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.00711)|
 |**2026-12-01**|**Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning**|Hyungmin Kim et.al.|[2612.00695v1](http://arxiv.org/abs/2612.00695v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00695)|
 |**2026-12-01**|**From Sim to Real and Back: A Physics Simulator for FIRST Tech Challenge**|Lening Li et.al.|[2612.00691v1](http://arxiv.org/abs/2612.00691v1)|[link](https://github.com/Springphy-AI/ftc-sim)|[αX↑0](https://alphaxiv.org/abs/2612.00691)|
 |**2026-12-01**|**Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation**|Mohsen Kaboli et.al.|[2612.00636v1](http://arxiv.org/abs/2612.00636v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00636)|

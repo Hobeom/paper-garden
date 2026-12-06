@@ -1,6 +1,6 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.05
+### Updated on 2026.12.06
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@
 |**2026-12-01**|**Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs**|Haibo Hu et.al.|[2612.01806v1](http://arxiv.org/abs/2612.01806v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01806)|
 |**2026-12-01**|**AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling**|Jianqiang Xiao et.al.|[2612.01672v1](http://arxiv.org/abs/2612.01672v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01672)|
 |**2026-12-01**|**HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation**|Yiei Wang et.al.|[2612.01281v1](http://arxiv.org/abs/2612.01281v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01281)|
-|**2026-12-01**|**DriveEL: Learning to Drive from Experience**|Yuehao Song et.al.|[2612.01252v1](http://arxiv.org/abs/2612.01252v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01252)|
+|**2026-12-01**|**DriveEL: Learning to Drive from Experience**|Yuehao Song et.al.|[2612.01252v1](http://arxiv.org/abs/2612.01252v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.01252)|
 |**2026-12-01**|**Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation**|Sung-Hyun Kim et.al.|[2612.01195v1](http://arxiv.org/abs/2612.01195v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01195)|
 |**2026-12-01**|**CoReMem: Coverage-Aware Multi-Resolution Spatial Memory for Vision-Language Navigation**|Han Zhou et.al.|[2612.01187v1](http://arxiv.org/abs/2612.01187v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01187)|
 |**2026-12-01**|**ReGeoVLN: Reliability-Guided Geometric State Learning for Vision-Language Navigation**|Ruiqi Zeng et.al.|[2612.01147v1](http://arxiv.org/abs/2612.01147v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01147)|
@@ -49,7 +49,7 @@
 |**2026-11-30**|**GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models**|Pinhan Fu et.al.|[2611.40897v1](http://arxiv.org/abs/2611.40897v1)|[link](https://github.com/GWM-Drive-Research/GWMDriveVLA)|[αX↑0](https://alphaxiv.org/abs/2611.40897)|
 |**2026-11-30**|**MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes**|Jinlei Wang et.al.|[2611.40836v1](http://arxiv.org/abs/2611.40836v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.40836)|
 |**2026-12-02**|**DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes**|Jiayi Xu et.al.|[2611.40556v3](http://arxiv.org/abs/2611.40556v3)|[link](https://github.com/XUjiayi777/DriveRender)|[🤗👍9](https://huggingface.co/papers/2611.40556) [αX↑0](https://alphaxiv.org/abs/2611.40556)|
-|**2026-11-29**|**RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory**|Zhikai Wang et.al.|[2611.39306v1](http://arxiv.org/abs/2611.39306v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39306)|
+|**2026-11-29**|**RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory**|Zhikai Wang et.al.|[2611.39306v1](http://arxiv.org/abs/2611.39306v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.39306)|
 |**2026-11-28**|**GenLPO: Generation-Informed Local Preference Optimization for Driving World Models**|Xunheng Kuang et.al.|[2611.38965v1](http://arxiv.org/abs/2611.38965v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38965)|
 |**2026-11-28**|**LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture**|Jiasong Feng et.al.|[2611.38945v1](http://arxiv.org/abs/2611.38945v1)|[link](https://github.com/fjscfy/LandV)|[🤗👍1](https://huggingface.co/papers/2611.38945) [αX↑0](https://alphaxiv.org/abs/2611.38945)|
 |**2026-11-28**|**Bench2Drive-Plan: Bridging Privileged Planner and End-to-End Autonomous Driving under Shared Protocols**|Haoran Liu et.al.|[2611.38920v1](http://arxiv.org/abs/2611.38920v1)|[link](https://github.com/chtholly3/Bench2Drive-Plan)|[αX↑0](https://alphaxiv.org/abs/2611.38920)|
@@ -72,7 +72,7 @@
 |**2026-11-26**|**APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning**|Zhiguo Zhao et.al.|[2611.35487v1](http://arxiv.org/abs/2611.35487v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35487)|
 |**2026-11-25**|**DhakaSense: A Multimodal Driving Dataset and Benchmark for Dense, Heterogeneous Traffic in Dhaka**|Mollah Md Saif et.al.|[2611.35184v1](http://arxiv.org/abs/2611.35184v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35184)|
 |**2026-11-25**|**J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds**|Pauline Nässlander et.al.|[2611.35165v1](http://arxiv.org/abs/2611.35165v1)|[link](https://github.com/PaulineNasslander/J3PA)|[αX↑3](https://alphaxiv.org/abs/2611.35165)|
-|**2026-11-25**|**EmbedAnythingAV: Towards Omnimodal Embeddings for Autonomous Driving**|Philip Jacobson et.al.|[2611.35159v1](http://arxiv.org/abs/2611.35159v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.35159)|
+|**2026-11-25**|**EmbedAnythingAV: Towards Omnimodal Embeddings for Autonomous Driving**|Philip Jacobson et.al.|[2611.35159v1](http://arxiv.org/abs/2611.35159v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.35159)|
 |**2026-11-27**|**Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution**|Yusen Feng et.al.|[2611.34655v2](http://arxiv.org/abs/2611.34655v2)|null|[αX↑5](https://alphaxiv.org/abs/2611.34655)|
 |**2026-11-30**|**Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models**|Zikai Zhang et.al.|[2611.34614v2](http://arxiv.org/abs/2611.34614v2)|null|[αX↑3](https://alphaxiv.org/abs/2611.34614)|
 |**2026-11-25**|**Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output**|Reshad Ul Karim et.al.|[2611.34561v1](http://arxiv.org/abs/2611.34561v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.34561)|

@@ -1,9 +1,10 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.07
+### Updated on 2026.12.08
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-05**|**TASC: Trajectory-Aware Spatiotemporally Coherent Scene Evolution in Plan-Conditioned Driving World Models**|Tao An et.al.|[2612.08782v1](http://arxiv.org/abs/2612.08782v1)|[link](https://github.com/Dovisya/TASC)|[αX↑0](https://alphaxiv.org/abs/2612.08782)|
 |**2026-12-04**|**Beyond Pixels: Grounding Video World Models with State-Centric Information**|Alyx Liao et.al.|[2612.07837v1](http://arxiv.org/abs/2612.07837v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.07837)|
 |**2026-12-04**|**LExUS: LiDAR Outlier Exposure for 3D Unknown Segmentation in Autonomous Driving**|Alessandro Marinai et.al.|[2612.07716v1](http://arxiv.org/abs/2612.07716v1)|[link](https://github.com/vandal-lab/LExUS)|[αX↑0](https://alphaxiv.org/abs/2612.07716)|
 |**2026-12-04**|**Multi-Evidence Attention for Autonomous Driving Planners**|Lechen Hu et.al.|[2612.07348v1](http://arxiv.org/abs/2612.07348v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.07348)|
@@ -31,7 +32,7 @@
 |**2026-12-02**|**SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation**|Zhen Li et.al.|[2612.04110v1](http://arxiv.org/abs/2612.04110v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04110)|
 |**2026-12-02**|**SURE: Dual-Source Uncertainty-Aware Historical Memory for Aerial Vision-Language Navigation**|Heyu Sun et.al.|[2612.03878v1](http://arxiv.org/abs/2612.03878v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03878)|
 |**2026-12-02**|**DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation**|Tianle Chen et.al.|[2612.03708v1](http://arxiv.org/abs/2612.03708v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03708)|
-|**2026-12-02**|**STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification**|Zishen Wang et.al.|[2612.03675v1](http://arxiv.org/abs/2612.03675v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03675)|
+|**2026-12-05**|**STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification**|Zishen Wang et.al.|[2612.03675v2](http://arxiv.org/abs/2612.03675v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.03675)|
 |**2026-12-02**|**PACR: Physics-Aware Constraint Regularization for Bridging the Planning-to-Execution Gap in End-to-End Autonomous Driving**|Zhuding Liang et.al.|[2612.03194v1](http://arxiv.org/abs/2612.03194v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03194)|
 |**2026-12-02**|**CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models**|Kensuke Nakamura et.al.|[2612.03058v1](http://arxiv.org/abs/2612.03058v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03058)|
 |**2026-12-02**|**AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment**|Peng Xu et.al.|[2612.03001v1](http://arxiv.org/abs/2612.03001v1)|[link](https://github.com/XuPeng23/AeroVLA)|[αX↑0](https://alphaxiv.org/abs/2612.03001)|
@@ -55,7 +56,7 @@
 |**2026-12-03**|**Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering**|Hongjin Chen et.al.|[2611.41729v3](http://arxiv.org/abs/2611.41729v3)|null|[αX↑1](https://alphaxiv.org/abs/2611.41729)|
 |**2026-11-30**|**GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models**|Pinhan Fu et.al.|[2611.40897v1](http://arxiv.org/abs/2611.40897v1)|[link](https://github.com/GWM-Drive-Research/GWMDriveVLA)|[αX↑0](https://alphaxiv.org/abs/2611.40897)|
 |**2026-11-30**|**MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes**|Jinlei Wang et.al.|[2611.40836v1](http://arxiv.org/abs/2611.40836v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.40836)|
-|**2026-12-02**|**DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes**|Jiayi Xu et.al.|[2611.40556v3](http://arxiv.org/abs/2611.40556v3)|[link](https://github.com/XUjiayi777/DriveRender)|[🤗👍9](https://huggingface.co/papers/2611.40556) [αX↑0](https://alphaxiv.org/abs/2611.40556)|
+|**2026-12-02**|**DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes**|Jiayi Xu et.al.|[2611.40556v3](http://arxiv.org/abs/2611.40556v3)|[link](https://github.com/XUjiayi777/DriveRender)|[🤗👍18](https://huggingface.co/papers/2611.40556) [αX↑0](https://alphaxiv.org/abs/2611.40556)|
 |**2026-11-29**|**RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory**|Zhikai Wang et.al.|[2611.39306v1](http://arxiv.org/abs/2611.39306v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.39306)|
 |**2026-11-28**|**GenLPO: Generation-Informed Local Preference Optimization for Driving World Models**|Xunheng Kuang et.al.|[2611.38965v1](http://arxiv.org/abs/2611.38965v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38965)|
 |**2026-11-28**|**LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture**|Jiasong Feng et.al.|[2611.38945v1](http://arxiv.org/abs/2611.38945v1)|[link](https://github.com/fjscfy/LandV)|[🤗👍1](https://huggingface.co/papers/2611.38945) [αX↑0](https://alphaxiv.org/abs/2611.38945)|

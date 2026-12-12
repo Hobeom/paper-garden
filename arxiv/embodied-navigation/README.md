@@ -1,6 +1,6 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.11
+### Updated on 2026.12.12
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -102,7 +102,7 @@
 |**2026-12-03**|**Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering**|Hongjin Chen et.al.|[2611.41729v3](http://arxiv.org/abs/2611.41729v3)|null|[αX↑1](https://alphaxiv.org/abs/2611.41729)|
 |**2026-11-30**|**GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models**|Pinhan Fu et.al.|[2611.40897v1](http://arxiv.org/abs/2611.40897v1)|[link](https://github.com/GWM-Drive-Research/GWMDriveVLA)|[αX↑0](https://alphaxiv.org/abs/2611.40897)|
 |**2026-11-30**|**MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes**|Jinlei Wang et.al.|[2611.40836v1](http://arxiv.org/abs/2611.40836v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.40836)|
-|**2026-12-02**|**DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes**|Jiayi Xu et.al.|[2611.40556v3](http://arxiv.org/abs/2611.40556v3)|[link](https://github.com/XUjiayi777/DriveRender)|[🤗👍21](https://huggingface.co/papers/2611.40556) [αX↑0](https://alphaxiv.org/abs/2611.40556)|
+|**2026-12-02**|**DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes**|Jiayi Xu et.al.|[2611.40556v3](http://arxiv.org/abs/2611.40556v3)|[link](https://github.com/XUjiayi777/DriveRender)|[🤗👍22](https://huggingface.co/papers/2611.40556) [αX↑0](https://alphaxiv.org/abs/2611.40556)|
 |**2026-11-29**|**RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory**|Zhikai Wang et.al.|[2611.39306v1](http://arxiv.org/abs/2611.39306v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.39306)|
 |**2026-11-28**|**GenLPO: Generation-Informed Local Preference Optimization for Driving World Models**|Xunheng Kuang et.al.|[2611.38965v1](http://arxiv.org/abs/2611.38965v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38965)|
 |**2026-11-28**|**LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture**|Jiasong Feng et.al.|[2611.38945v1](http://arxiv.org/abs/2611.38945v1)|[link](https://github.com/fjscfy/LandV)|[🤗👍1](https://huggingface.co/papers/2611.38945) [αX↑0](https://alphaxiv.org/abs/2611.38945)|
@@ -503,11 +503,15 @@
 |**2026-08-20**|**WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN**|Yuehao Huang et.al.|[2608.07267v2](http://arxiv.org/abs/2608.07267v2)|null|[αX↑18](https://alphaxiv.org/abs/2608.07267)|
 |**2026-07-31**|**Auto-JEPA: A Latent World Model of Continuous Intent for End-to-End Autonomous Driving**|Jiwei Yang et.al.|[2607.29031v1](http://arxiv.org/abs/2607.29031v1)|null|[αX↑20](https://alphaxiv.org/abs/2607.29031)|
 |**2026-07-28**|**Towards Trustworthy Embodied Intelligence: A Systems Framework and Graded Trustworthiness Levels**|Xinyu Yang et.al.|[2607.26121v1](http://arxiv.org/abs/2607.26121v1)|null|[αX↑11](https://alphaxiv.org/abs/2607.26121)|
+|**2026-07-22**|**NavVerse: Benchmarking Indoor-to-Outdoor Embodied Navigation in Continuous Robot Simulation**|Junzhe Wu et.al.|[2607.19695v1](http://arxiv.org/abs/2607.19695v1)|null|[αX↑19](https://alphaxiv.org/abs/2607.19695)|
 |**2026-07-23**|**Anticipate Before Acting: Future-State-Conditioned Vision-Language Navigation**|Lingfeng Zhang et.al.|[2607.18042v2](http://arxiv.org/abs/2607.18042v2)|null|[αX↑17](https://alphaxiv.org/abs/2607.18042)|
+|**2026-07-23**|**GeoWorldAD: Geometry World Action Model for Autonomous Driving**|Songyan Zhang et.al.|[2607.17521v2](http://arxiv.org/abs/2607.17521v2)|null|[αX↑31](https://alphaxiv.org/abs/2607.17521)|
 |**2026-07-18**|**Token-Wise Latent Streaming from Slow Reasoners to Fast Planners for Dynamic Vision Language Navigation**|Tianshuai Hu et.al.|[2607.16806v1](http://arxiv.org/abs/2607.16806v1)|null|[αX↑3](https://alphaxiv.org/abs/2607.16806)|
+|**2026-11-25**|**Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation**|NVIDIA et.al.|[2607.14203v3](http://arxiv.org/abs/2607.14203v3)|null|[αX↑32](https://alphaxiv.org/abs/2607.14203)|
 |**2026-07-09**|**FSD-VLN: Fast-Slow Dual-System Modeling for Aerial Long-Horizon Vision-Language Navigation**|Xueke Zhu et.al.|[2607.08359v1](http://arxiv.org/abs/2607.08359v1)|null|[αX↑18](https://alphaxiv.org/abs/2607.08359)|
 |**2026-07-06**|**UNIVERSE: Unified Video Action Models for Autonomous Driving with Flexible Mask-Modulated Modality Generation**|Mengmeng Liu et.al.|[2607.05133v1](http://arxiv.org/abs/2607.05133v1)|null|[αX↑14](https://alphaxiv.org/abs/2607.05133)|
 |**2026-10-13**|**LIME: Learning Intent-aware Camera Motion from Egocentric Video**|Boyang Sun et.al.|[2607.02417v2](http://arxiv.org/abs/2607.02417v2)|null|[αX↑17](https://alphaxiv.org/abs/2607.02417)|
+|**2026-07-02**|**DynFly: Dynamic-Aware Continuous Trajectory Generation for UAV Vision-Language Navigation in Urban Environments**|Wen Jiang et.al.|[2606.31654v2](http://arxiv.org/abs/2606.31654v2)|null|[αX↑14](https://alphaxiv.org/abs/2606.31654)|
 |**2026-08-24**|**ReWorld: Representation Learning for World Action Models**|Tianze Xia et.al.|[2606.27504v2](http://arxiv.org/abs/2606.27504v2)|null|[αX↑33](https://alphaxiv.org/abs/2606.27504)|
 |**2026-06-18**|**World Engine: Towards the Era of Post-Training for Autonomous Driving**|Tianyu Li et.al.|[2606.19836v1](http://arxiv.org/abs/2606.19836v1)|null|[αX↑68](https://alphaxiv.org/abs/2606.19836)|
 |**2026-06-19**|**Scaling Self-Play for End-to-End Driving**|Luke Rowe et.al.|[2606.19641v2](http://arxiv.org/abs/2606.19641v2)|[link](https://github.com/montrealrobotics/gigapixel)|[αX↑35](https://alphaxiv.org/abs/2606.19641)|
@@ -520,6 +524,7 @@
 |**2026-11-12**|**NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation**|Aarti Basant et.al.|[2606.03159v4](http://arxiv.org/abs/2606.03159v4)|[link](https://github.com/nv-tlabs/omni-dreams)|[🤗👍23](https://huggingface.co/papers/2606.03159) [αX↑90](https://alphaxiv.org/abs/2606.03159)|
 |**2026-05-31**|**Towards Interactive Video World Modeling: Frontiers, Challenges, Benchmarks, and Future Trends**|Jiuming Liu et.al.|[2606.01164v1](http://arxiv.org/abs/2606.01164v1)|[link](https://github.com/liujiuming123/Awesome-Interactive-World-Model)|[αX↑28](https://alphaxiv.org/abs/2606.01164)|
 |**2026-10-06**|**StressDream: Steering Video World Models for Robust Policy Evaluation and Improvement**|Junwon Seo et.al.|[2606.00267v2](http://arxiv.org/abs/2606.00267v2)|[link](https://github.com/CMU-IntentLab/StressDream)|[🤗👍2](https://huggingface.co/papers/2606.00267) [αX↑17](https://alphaxiv.org/abs/2606.00267)|
+|**2026-05-25**|**Bridging the 2D-3D Gap: A Hierarchical Semantic-Geometric Map for Vision Language Navigation**|Kailing Li et.al.|[2606.00095v1](http://arxiv.org/abs/2606.00095v1)|[link](https://github.com/Teacher-Tom/HSGM_public)|[αX↑12](https://alphaxiv.org/abs/2606.00095)|
 |**2026-05-29**|**nuReasoning: A Reasoning-Centric Dataset and Benchmark for Long-Tail Autonomous Driving**|Zhiyu Huang et.al.|[2605.31572v1](http://arxiv.org/abs/2605.31572v1)|null|[αX↑38](https://alphaxiv.org/abs/2605.31572)|
 |**2026-05-27**|**DriveWAM: Video Generative Priors Enable Scalable World-Action Modeling for Autonomous Driving**|Chen Shi et.al.|[2605.28544v1](http://arxiv.org/abs/2605.28544v1)|null|[αX↑42](https://alphaxiv.org/abs/2605.28544)|
 |**2026-05-26**|**Uni-LaViRA: Language-Vision-Robot Actions Translation for Unified Embodied Navigation**|Hongyu Ding et.al.|[2605.27582v1](http://arxiv.org/abs/2605.27582v1)|null|[αX↑15](https://alphaxiv.org/abs/2605.27582)|
@@ -532,6 +537,8 @@
 |**2026-10-15**|**PathPainter: Transferring the Generalization Ability of Image Generation Models to Embodied Navigation**|Yijin Wang et.al.|[2605.07496v3](http://arxiv.org/abs/2605.07496v3)|null|[αX↑12](https://alphaxiv.org/abs/2605.07496)|
 |**2026-05-06**|**CRAFT: Counterfactual-to-Interactive Reinforcement Fine-Tuning for Driving Policies**|Keyu Chen et.al.|[2605.04470v1](http://arxiv.org/abs/2605.04470v1)|[link](https://github.com/CurryChen77/CraftPolicy)|[αX↑15](https://alphaxiv.org/abs/2605.04470)|
 |**2026-05-08**|**Xiaomi OneVL: One-Step Latent Reasoning and Planning with Vision-Language Explanation**|Jinghui Lu et.al.|[2604.18486v3](http://arxiv.org/abs/2604.18486v3)|[link](https://github.com/xiaomi-research/onevl)|[🤗👍94](https://huggingface.co/papers/2604.18486) [αX↑131](https://alphaxiv.org/abs/2604.18486)|
+|**2026-06-23**|**Dual-Anchoring: Addressing State Drift in Vision-Language Navigation**|Kangyi Wu et.al.|[2604.17473v4](http://arxiv.org/abs/2604.17473v4)|null|[αX↑9](https://alphaxiv.org/abs/2604.17473)|
+|**2026-04-17**|**FineCog-Nav: Integrating Fine-grained Cognitive Modules for Zero-shot Multimodal UAV Navigation**|Dian Shao et.al.|[2604.16298v1](http://arxiv.org/abs/2604.16298v1)|[link](https://github.com/SmartDianLab/FineCogNav)|[αX↑9](https://alphaxiv.org/abs/2604.16298)|
 |**2026-04-09**|**Fail2Drive: Benchmarking Closed-Loop Driving Generalization**|Simon Gerstenecker et.al.|[2604.08535v1](http://arxiv.org/abs/2604.08535v1)|[link](https://github.com/autonomousvision/fail2drive)|[αX↑12](https://alphaxiv.org/abs/2604.08535)|
 |**2026-07-01**|**DriveVA: Video Action Models are Zero-Shot Drivers**|Mengmeng Liu et.al.|[2604.04198v2](http://arxiv.org/abs/2604.04198v2)|null|[αX↑34](https://alphaxiv.org/abs/2604.04198)|
 |**2026-03-31**|**SparseDriveV2: Scoring is All You Need for End-to-End Autonomous Driving**|Wenchao Sun et.al.|[2603.29163v1](http://arxiv.org/abs/2603.29163v1)|[link](https://github.com/swc-17/SparseDriveV2)|[αX↑62](https://alphaxiv.org/abs/2603.29163)|

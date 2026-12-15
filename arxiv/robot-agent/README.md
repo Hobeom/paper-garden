@@ -1,6 +1,6 @@
 ## Robot & Agent
 
-### Updated on 2026.12.14
+### Updated on 2026.12.15
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -190,7 +190,7 @@
 |**2026-12-01**|**CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts**|Zeyu Guo et.al.|[2612.01901v1](http://arxiv.org/abs/2612.01901v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01901)|
 |**2026-12-01**|**KnowinAgent-for-RoboDojo Technical Report**|Chunyang Zhang et.al.|[2612.01893v1](http://arxiv.org/abs/2612.01893v1)|[link](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo)|[🤗👍5](https://huggingface.co/papers/2612.01893) [αX↑4](https://alphaxiv.org/abs/2612.01893)|
 |**2026-12-01**|**SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows**|Hongtao Zhang et.al.|[2612.01851v1](http://arxiv.org/abs/2612.01851v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01851)|
-|**2026-12-02**|**Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence**|Xinghang Li et.al.|[2612.01730v2](http://arxiv.org/abs/2612.01730v2)|null|[αX↑2](https://alphaxiv.org/abs/2612.01730)|
+|**2026-12-02**|**Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence**|Xinghang Li et.al.|[2612.01730v2](http://arxiv.org/abs/2612.01730v2)|[link](https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1)|[αX↑2](https://alphaxiv.org/abs/2612.01730)|
 |**2026-12-03**|**PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution**|Haodi Hu et.al.|[2612.01475v2](http://arxiv.org/abs/2612.01475v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.01475)|
 |**2026-12-01**|**BioAVNav: Emulating Biological Multisensory Integration in a Hierarchical Framework for Audio-Visual Navigation**|Hanyu Liu et.al.|[2612.01439v1](http://arxiv.org/abs/2612.01439v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01439)|
 |**2026-12-01**|**A Policy That Has Never Seen Its Robot: Action Fields for Visuomotor Imitation**|Qilin Zhong et.al.|[2612.01430v1](http://arxiv.org/abs/2612.01430v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01430)|
@@ -200,11 +200,11 @@
 |**2026-12-01**|**3D Manipulation Sketches Make Robot Data Generation Controllable**|Yangtao Chen et.al.|[2612.01057v1](http://arxiv.org/abs/2612.01057v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01057)|
 |**2026-12-01**|**Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents**|Shan You et.al.|[2612.00978v1](http://arxiv.org/abs/2612.00978v1)|[link](https://github.com/kairos-agi)|[αX↑4](https://alphaxiv.org/abs/2612.00978)|
 |**2026-12-03**|**WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image**|Lifu Wei et.al.|[2612.00969v2](http://arxiv.org/abs/2612.00969v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.00969)|
-|**2026-12-01**|**RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?**|Bingxuan Li et.al.|[2612.00957v1](http://arxiv.org/abs/2612.00957v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.00957)|
+|**2026-12-01**|**RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?**|Bingxuan Li et.al.|[2612.00957v1](http://arxiv.org/abs/2612.00957v1)|[link](https://github.com/RoboSimReady/code)|[αX↑3](https://alphaxiv.org/abs/2612.00957)|
 |**2026-12-01**|**RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory**|Sparsh Rastogi et.al.|[2612.00920v1](http://arxiv.org/abs/2612.00920v1)|[link](https://github.com/SparshRastogi/RETAIN)|[αX↑0](https://alphaxiv.org/abs/2612.00920)|
 |**2026-12-01**|**Residual Ordered Action Tokenization**|Kai Zhao et.al.|[2612.00919v1](http://arxiv.org/abs/2612.00919v1)|[link](https://github.com/intcomp/roat)|[αX↑0](https://alphaxiv.org/abs/2612.00919)|
 |**2026-12-01**|**ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis**|Makoto Sato et.al.|[2612.00846v1](http://arxiv.org/abs/2612.00846v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00846)|
-|**2026-12-01**|**PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act**|Ran Chen et.al.|[2612.00725v1](http://arxiv.org/abs/2612.00725v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.00725)|
+|**2026-12-01**|**PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act**|Ran Chen et.al.|[2612.00725v1](http://arxiv.org/abs/2612.00725v1)|[link](https://github.com/r1234chen/PuzzleMixEscape)|[αX↑1](https://alphaxiv.org/abs/2612.00725)|
 |**2026-12-01**|**Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation**|Mohsen Kaboli et.al.|[2612.00636v1](http://arxiv.org/abs/2612.00636v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00636)|
 |**2026-11-30**|**Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence**|Mohsen Kaboli et.al.|[2612.00432v1](http://arxiv.org/abs/2612.00432v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00432)|
 |**2026-11-30**|**Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene**|Aoxiang Gu et.al.|[2612.00289v1](http://arxiv.org/abs/2612.00289v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.00289)|
@@ -244,7 +244,7 @@
 |**2026-11-29**|**$\nabla$ PO: Ultra-Efficient Policy Optimization Through Environment Gradients**|Weyl Lu et.al.|[2611.39503v1](http://arxiv.org/abs/2611.39503v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.39503)|
 |**2026-11-29**|**Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation**|Zijian Xiao et.al.|[2611.39453v1](http://arxiv.org/abs/2611.39453v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.39453)|
 |**2026-11-29**|**A Case of Mistaken Identity: Repairing Consequence Identity in World Action Models**|Zhiruo Zhou et.al.|[2611.39268v1](http://arxiv.org/abs/2611.39268v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.39268)|
-|**2026-11-29**|**Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction**|Ahmet Berke Gokmen et.al.|[2611.39249v1](http://arxiv.org/abs/2611.39249v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39249)|
+|**2026-11-29**|**Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction**|Ahmet Berke Gokmen et.al.|[2611.39249v1](http://arxiv.org/abs/2611.39249v1)|[link](https://github.com/berkegokmen1/contrastive-direction-steering)|[αX↑0](https://alphaxiv.org/abs/2611.39249)|
 |**2026-11-28**|**RoboStep: Robot Rewards Benefit from Tracking Task Progress Step by Step**|Shujie Zhang et.al.|[2611.39097v1](http://arxiv.org/abs/2611.39097v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39097)|
 |**2026-11-28**|**Short--Long Memory Cooperation for Streaming Scene Reconstruction**|Jiayu Xiong et.al.|[2611.38765v1](http://arxiv.org/abs/2611.38765v1)|[link](https://github.com/Jiayu-Xiong/MemRAE)|[αX↑0](https://alphaxiv.org/abs/2611.38765)|
 |**2026-11-28**|**PaletteSim: Fast Multi-Engine Neural Simulation**|Dongwon Son et.al.|[2611.38697v1](http://arxiv.org/abs/2611.38697v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38697)|
@@ -262,7 +262,7 @@
 |**2026-11-27**|**EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?**|Xueyuan Yang et.al.|[2611.37053v1](http://arxiv.org/abs/2611.37053v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37053)|
 |**2026-11-27**|**MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation**|Wen Xiao et.al.|[2611.37034v1](http://arxiv.org/abs/2611.37034v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37034)|
 |**2026-11-27**|**GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization**|Hui Liu et.al.|[2611.36926v1](http://arxiv.org/abs/2611.36926v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36926)|
-|**2026-11-27**|**Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes**|Suyun Lee et.al.|[2611.36923v1](http://arxiv.org/abs/2611.36923v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36923)|
+|**2026-11-27**|**Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes**|Suyun Lee et.al.|[2611.36923v1](http://arxiv.org/abs/2611.36923v1)|[link](https://github.com/lee-su-yun/DiVE)|[αX↑0](https://alphaxiv.org/abs/2611.36923)|
 |**2026-11-27**|**Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation**|Zeyu Wang et.al.|[2611.36868v1](http://arxiv.org/abs/2611.36868v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36868)|
 |**2026-11-27**|**SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models**|Pengxiang Ding et.al.|[2611.36815v1](http://arxiv.org/abs/2611.36815v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36815)|
 |**2026-11-27**|**SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence**|Rui Li et.al.|[2611.36784v1](http://arxiv.org/abs/2611.36784v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36784)|
@@ -283,7 +283,7 @@
 |**2026-11-26**|**Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping**|Xuanyu Zhang et.al.|[2611.35840v1](http://arxiv.org/abs/2611.35840v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35840)|
 |**2026-11-26**|**AngularFM: Flow Matching on Joint Circles for Robot Manipulation**|Jiahang Tu et.al.|[2611.35721v1](http://arxiv.org/abs/2611.35721v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35721)|
 |**2026-11-26**|**What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models**|Yuanzhi He et.al.|[2611.35605v1](http://arxiv.org/abs/2611.35605v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35605)|
-|**2026-11-26**|**CarryQ: Temporal Error Compensation for Robot Action Tokenization**|Shuaijun Liu et.al.|[2611.35389v1](http://arxiv.org/abs/2611.35389v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35389)|
+|**2026-11-26**|**CarryQ: Temporal Error Compensation for Robot Action Tokenization**|Shuaijun Liu et.al.|[2611.35389v1](http://arxiv.org/abs/2611.35389v1)|[link](https://github.com/NEBULIS-Lab/CarryQ)|[αX↑0](https://alphaxiv.org/abs/2611.35389)|
 |**2026-11-25**|**RoboEvo $^2$ : Recursive Robot Self-Improvement via Harness-Policy Co-Evolution**|Chenzhi Liu et.al.|[2611.34675v1](http://arxiv.org/abs/2611.34675v1)|[link](https://github.com/kaiknower/RoboEvo2)|[🤗👍11](https://huggingface.co/papers/2611.34675) [αX↑17](https://alphaxiv.org/abs/2611.34675)|
 |**2026-11-25**|**DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering**|Ruixiang Wang et.al.|[2611.34671v1](http://arxiv.org/abs/2611.34671v1)|[link](https://github.com/RobbinW/DemoFoundry)|[🤗👍4](https://huggingface.co/papers/2611.34671) [αX↑3](https://alphaxiv.org/abs/2611.34671)|
 |**2026-11-25**|**Decision-Aligned Value Learning for Selective Adoption of EEG Fusion in Human-Robot Collaboration**|Xinjia Yu et.al.|[2611.34451v1](http://arxiv.org/abs/2611.34451v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.34451)|

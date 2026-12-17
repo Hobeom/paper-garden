@@ -1,9 +1,12 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.16
+### Updated on 2026.12.17
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-16**|**Sampling-Based Motion Replanning for End-to-End Autonomous Driving**|Yuhong Jiang et.al.|[2612.26754v1](http://arxiv.org/abs/2612.26754v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26754)|
+|**2026-12-16**|**RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents**|Ziyang Sun et.al.|[2612.25795v1](http://arxiv.org/abs/2612.25795v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25795)|
+|**2026-12-15**|**A Benchmark of Knowing Unknown Things in Multi-Modal Sensor Streams**|Natalie Grabowsky et.al.|[2612.25570v1](http://arxiv.org/abs/2612.25570v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25570)|
 |**2026-12-15**|**FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications**|Cedric Le Gentil et.al.|[2612.24759v1](http://arxiv.org/abs/2612.24759v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24759)|
 |**2026-12-15**|**Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle**|Yuanbiao Cao et.al.|[2612.24753v1](http://arxiv.org/abs/2612.24753v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24753)|
 |**2026-12-15**|**LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation**|Juan Luis Hortelano et.al.|[2612.24727v1](http://arxiv.org/abs/2612.24727v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24727)|
@@ -31,10 +34,10 @@
 |**2026-12-12**|**ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis**|Yuan Ji et.al.|[2612.19520v1](http://arxiv.org/abs/2612.19520v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19520)|
 |**2026-12-11**|**Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car**|Bhanuteja Vadlamudi et.al.|[2612.19363v1](http://arxiv.org/abs/2612.19363v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19363)|
 |**2026-12-11**|**AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport**|Yinghao Li et.al.|[2612.18458v1](http://arxiv.org/abs/2612.18458v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18458)|
-|**2026-12-11**|**TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation**|Yuhan Xiao et.al.|[2612.18284v1](http://arxiv.org/abs/2612.18284v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18284)|
+|**2026-12-16**|**TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation**|Yuhan Xiao et.al.|[2612.18284v2](http://arxiv.org/abs/2612.18284v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.18284)|
 |**2026-12-11**|**RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation**|Jiankun Peng et.al.|[2612.18229v1](http://arxiv.org/abs/2612.18229v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18229)|
-|**2026-12-15**|**Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving**|Deqing Liu et.al.|[2612.17955v2](http://arxiv.org/abs/2612.17955v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.17955)|
-|**2026-12-11**|**RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation**|Tung Phan-Minh et.al.|[2612.17894v1](http://arxiv.org/abs/2612.17894v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17894)|
+|**2026-12-15**|**Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving**|Deqing Liu et.al.|[2612.17955v2](http://arxiv.org/abs/2612.17955v2)|null|[αX↑2](https://alphaxiv.org/abs/2612.17955)|
+|**2026-12-11**|**RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation**|Tung Phan-Minh et.al.|[2612.17894v1](http://arxiv.org/abs/2612.17894v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.17894)|
 |**2026-12-14**|**JoLI: Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126v2](http://arxiv.org/abs/2612.17126v2)|[link](https://github.com/stephecw/JoLI)|[αX↑2](https://alphaxiv.org/abs/2612.17126)|
 |**2026-12-10**|**SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving**|Stefan Orf et.al.|[2612.16599v1](http://arxiv.org/abs/2612.16599v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16599)|
 |**2026-12-10**|**Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness**|Feinan Cheng et.al.|[2612.16456v1](http://arxiv.org/abs/2612.16456v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16456)|
@@ -42,7 +45,7 @@
 |**2026-12-09**|**OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering**|Yiran Zhang et.al.|[2612.15629v1](http://arxiv.org/abs/2612.15629v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15629)|
 |**2026-12-09**|**An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection**|Alaa Daoud et.al.|[2612.15425v1](http://arxiv.org/abs/2612.15425v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15425)|
 |**2026-12-09**|**Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts**|Klara Reichard et.al.|[2612.15289v1](http://arxiv.org/abs/2612.15289v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15289)|
-|**2026-12-09**|**GeoAuto: Output-Level Geometry Supervision for Driving VLAs**|Feng Qiao et.al.|[2612.15210v1](http://arxiv.org/abs/2612.15210v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15210)|
+|**2026-12-09**|**GeoAuto: Output-Level Geometry Supervision for Driving VLAs**|Feng Qiao et.al.|[2612.15210v1](http://arxiv.org/abs/2612.15210v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.15210)|
 |**2026-12-09**|**See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving**|Ying Yuan et.al.|[2612.14725v1](http://arxiv.org/abs/2612.14725v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14725)|
 |**2026-12-09**|**SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection**|Xin Zhao et.al.|[2612.14576v1](http://arxiv.org/abs/2612.14576v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.14576)|
 |**2026-12-09**|**InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction**|Pin Tang et.al.|[2612.14504v1](http://arxiv.org/abs/2612.14504v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.14504)|

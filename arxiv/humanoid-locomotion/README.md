@@ -1,6 +1,6 @@
 ## Humanoid & Locomotion
 
-### Updated on 2026.12.18
+### Updated on 2026.12.19
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.19
+### Updated on 2026.12.20
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -49,7 +49,7 @@
 |**2026-12-14**|**JoLI: Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126v2](http://arxiv.org/abs/2612.17126v2)|[link](https://github.com/stephecw/JoLI)|[αX↑2](https://alphaxiv.org/abs/2612.17126)|
 |**2026-12-10**|**SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving**|Stefan Orf et.al.|[2612.16599v1](http://arxiv.org/abs/2612.16599v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16599)|
 |**2026-12-10**|**Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness**|Feinan Cheng et.al.|[2612.16456v1](http://arxiv.org/abs/2612.16456v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16456)|
-|**2026-12-10**|**DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing**|Zirui Li et.al.|[2612.16385v1](http://arxiv.org/abs/2612.16385v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.16385)|
+|**2026-12-10**|**DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing**|Zirui Li et.al.|[2612.16385v1](http://arxiv.org/abs/2612.16385v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.16385)|
 |**2026-12-09**|**OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering**|Yiran Zhang et.al.|[2612.15629v1](http://arxiv.org/abs/2612.15629v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15629)|
 |**2026-12-09**|**An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection**|Alaa Daoud et.al.|[2612.15425v1](http://arxiv.org/abs/2612.15425v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15425)|
 |**2026-12-09**|**Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts**|Klara Reichard et.al.|[2612.15289v1](http://arxiv.org/abs/2612.15289v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15289)|

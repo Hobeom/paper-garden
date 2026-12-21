@@ -1,9 +1,41 @@
 ## World Models
 
-### Updated on 2026.12.20
+### Updated on 2026.12.21
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-18**|**Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges**|Shengqiong Wu et.al.|[2612.31362v1](http://arxiv.org/abs/2612.31362v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31362)|
+|**2026-12-18**|**SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions**|Ethan Mendes et.al.|[2612.31328v1](http://arxiv.org/abs/2612.31328v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31328)|
+|**2026-12-18**|**Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics**|Avirup Das et.al.|[2612.31136v1](http://arxiv.org/abs/2612.31136v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31136)|
+|**2026-12-18**|**A scalable architecture for learning economic world models**|Arnau Quera-Bofarull et.al.|[2612.31123v1](http://arxiv.org/abs/2612.31123v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31123)|
+|**2026-12-18**|**Physiological world models need an explicit model of observation**|Nicholas Konz et.al.|[2612.31082v1](http://arxiv.org/abs/2612.31082v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31082)|
+|**2026-12-18**|**ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback**|Zikai Wang et.al.|[2612.31059v1](http://arxiv.org/abs/2612.31059v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31059)|
+|**2026-12-18**|**Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction**|Yunxuan Fang et.al.|[2612.30937v1](http://arxiv.org/abs/2612.30937v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30937)|
+|**2026-12-18**|**Res-JEPA: Residual Prediction for Latent World Modeling**|Dongao Cai et.al.|[2612.30832v1](http://arxiv.org/abs/2612.30832v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30832)|
+|**2026-12-18**|**Solis: Streaming Unified World Models for Robotic Interaction**|Chenming Zhang et.al.|[2612.30630v1](http://arxiv.org/abs/2612.30630v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30630)|
+|**2026-12-18**|**PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose**|Keyu Ji et.al.|[2612.30626v1](http://arxiv.org/abs/2612.30626v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30626)|
+|**2026-12-18**|**TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control**|Zhaoyang Liu et.al.|[2612.30622v1](http://arxiv.org/abs/2612.30622v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30622)|
+|**2026-12-18**|**ForceWorld: A Force World Simulator with Visual and Force Feedback**|Yefei Chen et.al.|[2612.30334v1](http://arxiv.org/abs/2612.30334v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30334)|
+|**2026-12-18**|**STANCE: Contact-Routed World Models for Differentiable Humanoid Control**|Xiaolei Chu et.al.|[2612.30257v1](http://arxiv.org/abs/2612.30257v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30257)|
+|**2026-12-18**|**A Minimal Action-Conditioned Energy-Based Predictive Model Learns a Filtering-Sufficient Latent State from a Single Scalar Observation**|Selçuk Yazar et.al.|[2612.30235v1](http://arxiv.org/abs/2612.30235v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30235)|
+|**2026-12-18**|**LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning**|Jiageng Liu et.al.|[2612.30223v1](http://arxiv.org/abs/2612.30223v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30223)|
+|**2026-12-18**|**Dexterous In-Hand Reorientation via Proprioceptive World Action Model**|Zitong Feng et.al.|[2612.30207v1](http://arxiv.org/abs/2612.30207v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30207)|
+|**2026-12-18**|**CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence**|Peng Yin et.al.|[2612.30179v1](http://arxiv.org/abs/2612.30179v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30179)|
+|**2026-12-18**|**Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction**|Junyi Ma et.al.|[2612.30000v1](http://arxiv.org/abs/2612.30000v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30000)|
+|**2026-12-18**|**Masked Video-Action Prediction**|Zihan Jin et.al.|[2612.29977v1](http://arxiv.org/abs/2612.29977v1)|[link](https://github.com/Zihan-Zoe/VA-Joint-Predictor)|[αX↑2](https://alphaxiv.org/abs/2612.29977)|
+|**2026-12-18**|**CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting**|Jingliang He et.al.|[2612.29959v1](http://arxiv.org/abs/2612.29959v1)|[link](https://github.com/hejliang5/CoWM-Forecast)|[αX↑0](https://alphaxiv.org/abs/2612.29959)|
+|**2026-12-18**|**Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models**|Di Wu et.al.|[2612.29861v1](http://arxiv.org/abs/2612.29861v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29861)|
+|**2026-12-18**|**ForgeLM: a solver-grounded language model for steel frame design**|Mingyu Li et.al.|[2612.29850v1](http://arxiv.org/abs/2612.29850v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29850)|
+|**2026-12-17**|**DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling**|Imran Adham et.al.|[2612.29789v1](http://arxiv.org/abs/2612.29789v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29789)|
+|**2026-12-17**|**JEPath: a world model for first-person navigation**|Lounes Meddahi et.al.|[2612.29746v1](http://arxiv.org/abs/2612.29746v1)|[link](https://github.com/LounesMD/JEPath)|[αX↑0](https://alphaxiv.org/abs/2612.29746)|
+|**2026-12-17**|**A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ**|Pier-Jean Malandrino et.al.|[2612.29741v1](http://arxiv.org/abs/2612.29741v1)|[link](https://github.com/pjmalandrino/llvq-tetra)|[αX↑0](https://alphaxiv.org/abs/2612.29741)|
+|**2026-12-17**|**Generative World Chronology**|Zhongtao Wang et.al.|[2612.29737v1](http://arxiv.org/abs/2612.29737v1)|[link](https://github.com/ZhongtaoWang/GenerativeWorldChronology)|[αX↑0](https://alphaxiv.org/abs/2612.29737)|
+|**2026-12-17**|**SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving**|Edoardo Palladin et.al.|[2612.29704v1](http://arxiv.org/abs/2612.29704v1)|[link](https://github.com/torc-ai/SkipDreaming)|[αX↑0](https://alphaxiv.org/abs/2612.29704)|
+|**2026-12-17**|**Action-coordinate world models for precise control from offline data**|Tobias Schmähling et.al.|[2612.29612v1](http://arxiv.org/abs/2612.29612v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29612)|
+|**2026-12-17**|**ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation**|Fangcheng Jin et.al.|[2612.29589v1](http://arxiv.org/abs/2612.29589v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29589)|
+|**2026-12-17**|**STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models**|Youssef Ghallab et.al.|[2612.29539v1](http://arxiv.org/abs/2612.29539v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29539)|
+|**2026-12-17**|**Hyper-Dynamic Robot Manipulation**|Zhenyang Feng et.al.|[2612.29536v1](http://arxiv.org/abs/2612.29536v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29536)|
+|**2026-12-17**|**Post-training World Models for Control**|Francesco Capuano et.al.|[2612.29520v1](http://arxiv.org/abs/2612.29520v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.29520)|
 |**2026-12-17**|**Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring**|Umair Nawaz et.al.|[2612.29444v1](http://arxiv.org/abs/2612.29444v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29444)|
 |**2026-12-17**|**MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning**|Yiwei Lyu et.al.|[2612.29441v1](http://arxiv.org/abs/2612.29441v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29441)|
 |**2026-12-17**|**Hybrid Analytic Differentiability for Physics Simulation**|Eliot Xing et.al.|[2612.29429v1](http://arxiv.org/abs/2612.29429v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29429)|
@@ -38,14 +70,14 @@
 |**2026-12-17**|**SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models**|Bing Hu et.al.|[2612.27897v1](http://arxiv.org/abs/2612.27897v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27897)|
 |**2026-12-17**|**NOMUS-preview, A Neural Operator Model for Universal Simulation**|E. W. et.al.|[2612.27896v1](http://arxiv.org/abs/2612.27896v1)|[link](https://github.com/tyeah-kaixin/nomus-preview)|[αX↑1](https://alphaxiv.org/abs/2612.27896)|
 |**2026-12-17**|**Inside the Maze: Explicit Planning Costs for Navigation Latent World Models**|Liuyang Bai et.al.|[2612.27870v1](http://arxiv.org/abs/2612.27870v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.27870)|
-|**2026-12-17**|**Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models**|Kenta Ito et.al.|[2612.27869v1](http://arxiv.org/abs/2612.27869v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.27869)|
+|**2026-12-18**|**Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models**|Kenta Ito et.al.|[2612.27869v2](http://arxiv.org/abs/2612.27869v2)|null|[αX↑2](https://alphaxiv.org/abs/2612.27869)|
 |**2026-12-16**|**ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation**|Naman Shah et.al.|[2612.27334v1](http://arxiv.org/abs/2612.27334v1)|[link](https://github.com/allenai/ToyBlocks)|[αX↑1](https://alphaxiv.org/abs/2612.27334)|
 |**2026-12-16**|**Miro: Predicted Covariates as an Internal Reference for Forecast Revision in Time Series World Models**|Yangyou Liu et.al.|[2612.27313v1](http://arxiv.org/abs/2612.27313v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27313)|
 |**2026-12-16**|**LeShell: Planning on the Gaussian Shell of LeWorldModel**|Kai Lv et.al.|[2612.27309v1](http://arxiv.org/abs/2612.27309v1)|[link](https://github.com/JohnnyBoy1013/LeShell)|[αX↑0](https://alphaxiv.org/abs/2612.27309)|
 |**2026-12-16**|**MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds**|Qi Zhu et.al.|[2612.27264v1](http://arxiv.org/abs/2612.27264v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27264)|
 |**2026-12-16**|**HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction**|Junzhou Chen et.al.|[2612.27022v1](http://arxiv.org/abs/2612.27022v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27022)|
 |**2026-12-16**|**PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination**|Ziyi Lu et.al.|[2612.26977v1](http://arxiv.org/abs/2612.26977v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26977)|
-|**2026-12-16**|**Generative Artificial Intelligence**|Raphaël Millière et.al.|[2612.26960v1](http://arxiv.org/abs/2612.26960v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.26960)|
+|**2026-12-18**|**Generative Artificial Intelligence**|Raphaël Millière et.al.|[2612.26960v2](http://arxiv.org/abs/2612.26960v2)|null|[αX↑3](https://alphaxiv.org/abs/2612.26960)|
 |**2026-12-16**|**Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops**|Zhonghao Liu et.al.|[2612.26944v1](http://arxiv.org/abs/2612.26944v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.26944)|
 |**2026-12-17**|**EtherWM: Large Video Models for Minute-Long Robot World Modeling**|Shiqin Nie et.al.|[2612.26939v2](http://arxiv.org/abs/2612.26939v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.26939)|
 |**2026-12-16**|**TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning**|Zeyi Liu et.al.|[2612.26920v1](http://arxiv.org/abs/2612.26920v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26920)|
@@ -64,7 +96,7 @@
 |**2026-12-16**|**Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning**|Daniel Zhao et.al.|[2612.25726v1](http://arxiv.org/abs/2612.25726v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25726)|
 |**2026-12-16**|**World-Model-Based System Identification and Adaptive Humanoid Control**|Wenxi Chen et.al.|[2612.25700v1](http://arxiv.org/abs/2612.25700v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.25700)|
 |**2026-12-15**|**Improving Counterfactual Action Faithfulness for Surgical World Models**|Ziyan Wu et.al.|[2612.25474v1](http://arxiv.org/abs/2612.25474v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25474)|
-|**2026-12-15**|**RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents**|RUABench Team et.al.|[2612.25287v1](http://arxiv.org/abs/2612.25287v1)|null|[αX↑7](https://alphaxiv.org/abs/2612.25287)|
+|**2026-12-15**|**RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents**|RUABench Team et.al.|[2612.25287v1](http://arxiv.org/abs/2612.25287v1)|null|[αX↑8](https://alphaxiv.org/abs/2612.25287)|
 |**2026-12-15**|**Tour the World Using Internet Photos**|Laith Tahboub et.al.|[2612.25140v1](http://arxiv.org/abs/2612.25140v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.25140)|
 |**2026-12-15**|**BADAS-3-Edge: A Driving World Model That Runs on the Dashcam**|Roni Goldshmidt et.al.|[2612.25011v1](http://arxiv.org/abs/2612.25011v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.25011)|
 |**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Xinjiang Wang et.al.|[2612.24933v1](http://arxiv.org/abs/2612.24933v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.24933)|

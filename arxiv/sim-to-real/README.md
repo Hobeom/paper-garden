@@ -4,6 +4,10 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Runpei Dong et.al.|[2612.35514v1](http://arxiv.org/abs/2612.35514v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35514)|
+|**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513v1](http://arxiv.org/abs/2612.35513v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35513)|
+|**2026-12-21**|**From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins**|Eric Guiffo Kaigom et.al.|[2612.35342v1](http://arxiv.org/abs/2612.35342v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35342)|
+|**2026-12-21**|**RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies**|Andrea Protopapa et.al.|[2612.34831v1](http://arxiv.org/abs/2612.34831v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34831)|
 |**2026-12-21**|**Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation**|Xiangzhu Kong et.al.|[2612.34667v1](http://arxiv.org/abs/2612.34667v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34667)|
 |**2026-12-21**|**CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation**|Yongwei Chen et.al.|[2612.34071v1](http://arxiv.org/abs/2612.34071v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34071)|
 |**2026-12-21**|**Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation**|Jiahang Li et.al.|[2612.33920v1](http://arxiv.org/abs/2612.33920v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33920)|
@@ -47,7 +51,7 @@
 |**2026-12-11**|**Sim-to-Real Policy Repair using Weight-Space Programming**|Minahil Raza et.al.|[2612.17806v1](http://arxiv.org/abs/2612.17806v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.17806)|
 |**2026-12-18**|**Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need**|Axel Huebl et.al.|[2612.17314v2](http://arxiv.org/abs/2612.17314v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.17314)|
 |**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[2612.17098v1](http://arxiv.org/abs/2612.17098v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17098)|
-|**2026-12-11**|**From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**|Peiyan Li et.al.|[2612.17072v2](http://arxiv.org/abs/2612.17072v2)|null|[🤗👍79](https://huggingface.co/papers/2612.17072) [αX↑27](https://alphaxiv.org/abs/2612.17072)|
+|**2026-12-11**|**From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**|Peiyan Li et.al.|[2612.17072v2](http://arxiv.org/abs/2612.17072v2)|null|[🤗👍80](https://huggingface.co/papers/2612.17072) [αX↑27](https://alphaxiv.org/abs/2612.17072)|
 |**2026-12-10**|**A Feasibility-Aware Attitude Trajectory Planner for Small Satellites**|Patrick McKeen et.al.|[2612.16983v1](http://arxiv.org/abs/2612.16983v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16983)|
 |**2026-12-10**|**Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control**|Yeonseok Lee et.al.|[2612.16461v1](http://arxiv.org/abs/2612.16461v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16461)|
 |**2026-12-09**|**AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim**|Congrong Xu et.al.|[2612.15487v1](http://arxiv.org/abs/2612.15487v1)|null|[αX↑8](https://alphaxiv.org/abs/2612.15487)|
@@ -92,7 +96,7 @@
 |**2026-12-03**|**Z-Twin: From Anatomy Atlas to Physics Simulation of the Human Body - Contracting Soft-Tissue Muscles Produce Functional Movement**|Tim Unger et.al.|[2612.05768v1](http://arxiv.org/abs/2612.05768v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05768)|
 |**2026-12-03**|**UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning**|Yuan Fang et.al.|[2612.05265v1](http://arxiv.org/abs/2612.05265v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05265)|
 |**2026-12-15**|**Robust Site-Specific Learning for Cellular Positioning Using Digital Twins**|Canan Cebeci et.al.|[2612.04913v2](http://arxiv.org/abs/2612.04913v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.04913)|
-|**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362v1](http://arxiv.org/abs/2612.04362v1)|[link](https://github.com/MirroS-Lab/EmbodiVerse)|[🤗👍82](https://huggingface.co/papers/2612.04362) [αX↑88](https://alphaxiv.org/abs/2612.04362)|
+|**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362v1](http://arxiv.org/abs/2612.04362v1)|[link](https://github.com/MirroS-Lab/EmbodiVerse)|[🤗👍83](https://huggingface.co/papers/2612.04362) [αX↑88](https://alphaxiv.org/abs/2612.04362)|
 |**2026-12-02**|**What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid**|Ariel Bowen Hu et.al.|[2612.03747v1](http://arxiv.org/abs/2612.03747v1)|[link](https://github.com/menloresearch/cyclotron)|[αX↑2](https://alphaxiv.org/abs/2612.03747)|
 |**2026-12-02**|**Real-to-Sim-to-Real Apple Picking: Targeted Domain Randomization via System Identification**|Abhinav Jain et.al.|[2612.03552v1](http://arxiv.org/abs/2612.03552v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03552)|
 |**2026-12-02**|**Toward Explainable Causal Digital Twins for Task-Oriented RAN Optimization**|Shaowen Xiong et.al.|[2612.03535v1](http://arxiv.org/abs/2612.03535v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03535)|

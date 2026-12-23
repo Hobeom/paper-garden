@@ -593,6 +593,7 @@
 |**2026-07-06**|**UNIVERSE: Unified Video Action Models for Autonomous Driving with Flexible Mask-Modulated Modality Generation**|Mengmeng Liu et.al.|[2607.05133v1](http://arxiv.org/abs/2607.05133v1)|null|[αX↑14](https://alphaxiv.org/abs/2607.05133)|
 |**2026-10-13**|**LIME: Learning Intent-aware Camera Motion from Egocentric Video**|Boyang Sun et.al.|[2607.02417v2](http://arxiv.org/abs/2607.02417v2)|null|[αX↑17](https://alphaxiv.org/abs/2607.02417)|
 |**2026-07-02**|**DynFly: Dynamic-Aware Continuous Trajectory Generation for UAV Vision-Language Navigation in Urban Environments**|Wen Jiang et.al.|[2606.31654v2](http://arxiv.org/abs/2606.31654v2)|null|[αX↑14](https://alphaxiv.org/abs/2606.31654)|
+|**2026-06-29**|**Pondering the Way: Spatial-perceiving World Action Model for Embodied Navigation**|Hong Chen et.al.|[2606.29908v1](http://arxiv.org/abs/2606.29908v1)|null|[αX↑16](https://alphaxiv.org/abs/2606.29908)|
 |**2026-08-24**|**ReWorld: Representation Learning for World Action Models**|Tianze Xia et.al.|[2606.27504v2](http://arxiv.org/abs/2606.27504v2)|null|[αX↑33](https://alphaxiv.org/abs/2606.27504)|
 |**2026-06-18**|**World Engine: Towards the Era of Post-Training for Autonomous Driving**|Tianyu Li et.al.|[2606.19836v1](http://arxiv.org/abs/2606.19836v1)|null|[αX↑68](https://alphaxiv.org/abs/2606.19836)|
 |**2026-06-19**|**Scaling Self-Play for End-to-End Driving**|Luke Rowe et.al.|[2606.19641v2](http://arxiv.org/abs/2606.19641v2)|[link](https://github.com/montrealrobotics/gigapixel)|[αX↑35](https://alphaxiv.org/abs/2606.19641)|

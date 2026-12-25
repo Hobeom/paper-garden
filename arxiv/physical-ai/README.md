@@ -1,9 +1,19 @@
 ## Physical AI
 
-### Updated on 2026.12.24
+### Updated on 2026.12.25
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-24**|**GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents**|Yuanshuai Li et.al.|[2612.41331v1](http://arxiv.org/abs/2612.41331v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41331)|
+|**2026-12-24**|**PHYSCAST: Accurate and Efficient Neural Simulation for Rigid Bodies**|Dhrubo Saha et.al.|[2612.41311v1](http://arxiv.org/abs/2612.41311v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41311)|
+|**2026-12-24**|**From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf**|Yichong Zhang et.al.|[2612.40954v1](http://arxiv.org/abs/2612.40954v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40954)|
+|**2026-12-24**|**WorldPACE: Physically Aligned Post-Training for Reliable World Modeling**|Yuquan Xue et.al.|[2612.40834v1](http://arxiv.org/abs/2612.40834v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40834)|
+|**2026-12-24**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v1](http://arxiv.org/abs/2612.40796v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40796)|
+|**2026-12-24**|**LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning**|Jiankun Zhong et.al.|[2612.40699v1](http://arxiv.org/abs/2612.40699v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40699)|
+|**2026-12-24**|**Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness**|Edward Y. Chang et.al.|[2612.40347v1](http://arxiv.org/abs/2612.40347v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40347)|
+|**2026-12-24**|**Mission-Time-Constrained SC3 Co-Design for the Internet of Embodied AI Agents**|Yueshan Lin et.al.|[2612.40344v1](http://arxiv.org/abs/2612.40344v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40344)|
+|**2026-12-23**|**Blink: Efficient Egocentric Video Labeling for Robot Foundation Models**|Runyu Lu et.al.|[2612.40092v1](http://arxiv.org/abs/2612.40092v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40092)|
+|**2026-12-23**|**Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space**|Wanshui Gan et.al.|[2612.39846v1](http://arxiv.org/abs/2612.39846v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.39846)|
 |**2026-12-23**|**Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos**|Junlin He et.al.|[2612.39166v1](http://arxiv.org/abs/2612.39166v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.39166)|
 |**2026-12-23**|**LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence**|Yin Xie et.al.|[2612.38897v1](http://arxiv.org/abs/2612.38897v1)|[link](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)|[αX↑1](https://alphaxiv.org/abs/2612.38897)|
 |**2026-12-23**|**Agent-Guided Reinforcement Learning for Robot Policy Improvement**|Weijun Dong et.al.|[2612.38679v1](http://arxiv.org/abs/2612.38679v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38679)|
@@ -13,12 +23,12 @@
 |**2026-12-23**|**VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning**|Anjali Parashar et.al.|[2612.38122v1](http://arxiv.org/abs/2612.38122v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38122)|
 |**2026-12-22**|**BBM: Brain-Body Models for Real-Time Embodied Intelligence**|Haoran Lv et.al.|[2612.36600v1](http://arxiv.org/abs/2612.36600v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36600)|
 |**2026-12-21**|**Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge**|Huawei Noah EAI Team et.al.|[2612.35965v1](http://arxiv.org/abs/2612.35965v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35965)|
-|**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**|Sharpa et.al.|[2612.35449v1](http://arxiv.org/abs/2612.35449v1)|null|[αX↑13](https://alphaxiv.org/abs/2612.35449)|
+|**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**|Sharpa et.al.|[2612.35449v1](http://arxiv.org/abs/2612.35449v1)|null|[αX↑16](https://alphaxiv.org/abs/2612.35449)|
 |**2026-12-21**|**RoboVIF: Do Robots Follow What They Are Shown?**|Yuyang Liu et.al.|[2612.35352v1](http://arxiv.org/abs/2612.35352v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35352)|
 |**2026-12-21**|**STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models**|Iván del Pino et.al.|[2612.35226v1](http://arxiv.org/abs/2612.35226v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35226)|
 |**2026-12-21**|**SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation**|Pengteng Li et.al.|[2612.35137v1](http://arxiv.org/abs/2612.35137v1)|[link](https://github.com/inclusionAI/qsafe)|[αX↑1](https://alphaxiv.org/abs/2612.35137)|
 |**2026-12-21**|**Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management**|Sihoo Yoon et.al.|[2612.35051v1](http://arxiv.org/abs/2612.35051v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35051)|
-|**2026-12-21**|**Measuring progress in embodied AI for autonomous scientific experimentation**|Yuming Fu et.al.|[2612.35038v1](http://arxiv.org/abs/2612.35038v1)|[link](https://github.com/CSU-JPG/LabAtlas)|[🤗👍9](https://huggingface.co/papers/2612.35038) [αX↑0](https://alphaxiv.org/abs/2612.35038)|
+|**2026-12-21**|**Measuring progress in embodied AI for autonomous scientific experimentation**|Yuming Fu et.al.|[2612.35038v1](http://arxiv.org/abs/2612.35038v1)|[link](https://github.com/CSU-JPG/LabAtlas)|[🤗👍9](https://huggingface.co/papers/2612.35038) [αX↑1](https://alphaxiv.org/abs/2612.35038)|
 |**2026-12-21**|**Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference**|Siddhant Ray et.al.|[2612.35034v1](http://arxiv.org/abs/2612.35034v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35034)|
 |**2026-12-21**|**PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots**|Yuchen Wang et.al.|[2612.34892v1](http://arxiv.org/abs/2612.34892v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34892)|
 |**2026-12-21**|**Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment**|Yongzheng Lai et.al.|[2612.34431v1](http://arxiv.org/abs/2612.34431v1)|[link](https://github.com/unisis-lab/unisis)|[αX↑0](https://alphaxiv.org/abs/2612.34431)|
@@ -71,7 +81,7 @@
 |**2026-12-11**|**Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics**|Sameer Shah et.al.|[2612.19325v1](http://arxiv.org/abs/2612.19325v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19325)|
 |**2026-12-11**|**Action-Conditioned Video World Model as a Generalist Robotic Data Platform**|Weiyang Jin et.al.|[2612.18985v1](http://arxiv.org/abs/2612.18985v1)|[link](https://github.com/WayneJin0918/Echo-RoboWorld)|[🤗👍39](https://huggingface.co/papers/2612.18985) [αX↑7](https://alphaxiv.org/abs/2612.18985)|
 |**2026-12-16**|**Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces**|Yixian Zhang et.al.|[2612.18627v2](http://arxiv.org/abs/2612.18627v2)|null|[🤗👍59](https://huggingface.co/papers/2612.18627) [αX↑20](https://alphaxiv.org/abs/2612.18627)|
-|**2026-12-11**|**EmbodiChain: Generative Simulation and Model Learning for Physical AI**|Yueci Deng et.al.|[2612.18550v1](http://arxiv.org/abs/2612.18550v1)|[link](https://github.com/DexForce/EmbodiChain)|[αX↑2](https://alphaxiv.org/abs/2612.18550)|
+|**2026-12-24**|**EmbodiChain: Generative Simulation and Model Learning for Physical AI**|Yueci Deng et.al.|[2612.18550v2](http://arxiv.org/abs/2612.18550v2)|[link](https://github.com/DexForce/EmbodiChain)|[αX↑2](https://alphaxiv.org/abs/2612.18550)|
 |**2026-12-11**|**MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction**|Yifan Wu et.al.|[2612.18207v1](http://arxiv.org/abs/2612.18207v1)|[link](https://github.com/miro-dynamics/mirohand)|[αX↑11](https://alphaxiv.org/abs/2612.18207)|
 |**2026-12-17**|**A Generalist via Latent Actions for Real-World Robot Manipulation**|Jung Min Lee et.al.|[2612.18079v2](http://arxiv.org/abs/2612.18079v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.18079)|
 |**2026-12-11**|**BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework**|Meilin Suo et.al.|[2612.17981v1](http://arxiv.org/abs/2612.17981v1)|[link](https://github.com/box2ai-robotics/bocon)|[αX↑0](https://alphaxiv.org/abs/2612.17981)|

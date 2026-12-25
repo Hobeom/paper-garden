@@ -1,9 +1,15 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.24
+### Updated on 2026.12.25
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-24**|**AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation**|Haoyin Fan et.al.|[2612.41209v1](http://arxiv.org/abs/2612.41209v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41209)|
+|**2026-12-24**|**COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback**|Xing Liu et.al.|[2612.41132v1](http://arxiv.org/abs/2612.41132v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41132)|
+|**2026-12-24**|**LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning**|Jiankun Zhong et.al.|[2612.40699v1](http://arxiv.org/abs/2612.40699v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40699)|
+|**2026-12-24**|**A Scalable Deep Graph Generative Framework for Digital Twin Networks**|Resul Tugay et.al.|[2612.40400v1](http://arxiv.org/abs/2612.40400v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40400)|
+|**2026-12-23**|**Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion**|Kai Pei et.al.|[2612.40013v1](http://arxiv.org/abs/2612.40013v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40013)|
+|**2026-12-23**|**From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets**|Xinyu Lian et.al.|[2612.39800v1](http://arxiv.org/abs/2612.39800v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.39800)|
 |**2026-12-23**|**LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control**|Zeru Zhao et.al.|[2612.39159v1](http://arxiv.org/abs/2612.39159v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.39159)|
 |**2026-12-23**|**LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery**|Jaehyeok Oh et.al.|[2612.38887v1](http://arxiv.org/abs/2612.38887v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38887)|
 |**2026-12-23**|**Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning**|Devdutt Subhasish et.al.|[2612.38754v1](http://arxiv.org/abs/2612.38754v1)|[link](https://github.com/dsubhasish09/Infoprop-JAX)|[αX↑0](https://alphaxiv.org/abs/2612.38754)|
@@ -11,13 +17,13 @@
 |**2026-12-22**|**Design and training of error-robust large-scale AI models for zero-touch deployment on photonic tensor train accelerators**|Anferney Walther et.al.|[2612.36956v1](http://arxiv.org/abs/2612.36956v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36956)|
 |**2026-12-22**|**VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation**|Tianqi Zhu et.al.|[2612.36946v1](http://arxiv.org/abs/2612.36946v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.36946)|
 |**2026-12-22**|**Generalizable Hip Exoskeleton Control for Community Ambulation via Sim-to-real Reinforcement Learning and Online Optimization**|Zenian Liang et.al.|[2612.36710v1](http://arxiv.org/abs/2612.36710v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36710)|
-|**2026-12-22**|**HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation**|Yihang Zhang et.al.|[2612.36514v1](http://arxiv.org/abs/2612.36514v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.36514)|
+|**2026-12-24**|**HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation**|Yihang Zhang et.al.|[2612.36514v2](http://arxiv.org/abs/2612.36514v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.36514)|
 |**2026-12-22**|**Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs**|TRI Raiden Team et.al.|[2612.36361v1](http://arxiv.org/abs/2612.36361v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36361)|
 |**2026-12-22**|**4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation**|Haoming Li et.al.|[2612.36281v1](http://arxiv.org/abs/2612.36281v1)|[link](https://github.com/Haoming99/4DTac)|[αX↑0](https://alphaxiv.org/abs/2612.36281)|
 |**2026-12-22**|**Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances**|Jining Yang et.al.|[2612.36147v1](http://arxiv.org/abs/2612.36147v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36147)|
 |**2026-12-21**|**FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation**|Nicholas M. Blauch et.al.|[2612.35975v1](http://arxiv.org/abs/2612.35975v1)|[link](https://github.com/nblauch/fovi)|[αX↑1](https://alphaxiv.org/abs/2612.35975)|
-|**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Runpei Dong et.al.|[2612.35514v1](http://arxiv.org/abs/2612.35514v1)|null|[🤗👍60](https://huggingface.co/papers/2612.35514) [αX↑3](https://alphaxiv.org/abs/2612.35514)|
-|**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513v1](http://arxiv.org/abs/2612.35513v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.35513)|
+|**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Runpei Dong et.al.|[2612.35514v1](http://arxiv.org/abs/2612.35514v1)|null|[🤗👍60](https://huggingface.co/papers/2612.35514) [αX↑5](https://alphaxiv.org/abs/2612.35514)|
+|**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513v1](http://arxiv.org/abs/2612.35513v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.35513)|
 |**2026-12-21**|**From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins**|Eric Guiffo Kaigom et.al.|[2612.35342v1](http://arxiv.org/abs/2612.35342v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35342)|
 |**2026-12-21**|**RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies**|Andrea Protopapa et.al.|[2612.34831v1](http://arxiv.org/abs/2612.34831v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34831)|
 |**2026-12-21**|**Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation**|Xiangzhu Kong et.al.|[2612.34667v1](http://arxiv.org/abs/2612.34667v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34667)|
@@ -80,7 +86,7 @@
 |**2026-12-08**|**XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach**|Gottfried Hofmann et.al.|[2612.12850v1](http://arxiv.org/abs/2612.12850v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12850)|
 |**2026-12-08**|**State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning**|Barry Menglong Yao et.al.|[2612.12715v1](http://arxiv.org/abs/2612.12715v1)|null|[🤗👍1](https://huggingface.co/papers/2612.12715) [αX↑0](https://alphaxiv.org/abs/2612.12715)|
 |**2026-12-08**|**HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning**|Wei Zhu et.al.|[2612.12609v1](http://arxiv.org/abs/2612.12609v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.12609)|
-|**2026-12-10**|**RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real**|Zengxiang Huang et.al.|[2612.12589v2](http://arxiv.org/abs/2612.12589v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.12589)|
+|**2026-12-24**|**RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real**|Zengxiang Huang et.al.|[2612.12589v3](http://arxiv.org/abs/2612.12589v3)|null|[αX↑1](https://alphaxiv.org/abs/2612.12589)|
 |**2026-12-08**|**Kinex: One Self-Improving Agent for Every Robot**|Chenxiao Gao et.al.|[2612.12448v1](http://arxiv.org/abs/2612.12448v1)|[link](https://github.com/stacx-lab/kinex)|[αX↑2](https://alphaxiv.org/abs/2612.12448)|
 |**2026-12-08**|**AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing**|Jason Chen et.al.|[2612.12289v1](http://arxiv.org/abs/2612.12289v1)|[link](https://github.com/jasoon-chen/AgentMimic)|[αX↑17](https://alphaxiv.org/abs/2612.12289)|
 |**2026-12-07**|**Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin**|Jaeyoun Choi et.al.|[2612.12095v1](http://arxiv.org/abs/2612.12095v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12095)|

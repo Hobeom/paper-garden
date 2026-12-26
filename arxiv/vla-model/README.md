@@ -4,16 +4,16 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
-|**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454v1](http://arxiv.org/abs/2612.41454v1)|[link](https://github.com/iPPLab/WAM-vs-VLA)|[αX↑3](https://alphaxiv.org/abs/2612.41454)|
+|**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454v1](http://arxiv.org/abs/2612.41454v1)|[link](https://github.com/iPPLab/WAM-vs-VLA)|[αX↑7](https://alphaxiv.org/abs/2612.41454)|
 |**2026-12-24**|**MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs**|Yifan Chang et.al.|[2612.41128v1](http://arxiv.org/abs/2612.41128v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41128)|
 |**2026-12-24**|**WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models**|Hankyeol Kim et.al.|[2612.41035v1](http://arxiv.org/abs/2612.41035v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41035)|
-|**2026-12-24**|**$η_0$ : On the Emergence of Robot Use Capabilities in Agentic Models**|Yifei Zhang et.al.|[2612.40976v1](http://arxiv.org/abs/2612.40976v1)|[link](https://github.com/OpenMOSS/OpenETA)|[αX↑0](https://alphaxiv.org/abs/2612.40976)|
+|**2026-12-24**|**$η_0$ : On the Emergence of Robot Use Capabilities in Agentic Models**|Yifei Zhang et.al.|[2612.40976v1](http://arxiv.org/abs/2612.40976v1)|[link](https://github.com/OpenMOSS/OpenETA)|[αX↑2](https://alphaxiv.org/abs/2612.40976)|
 |**2026-12-24**|**SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation**|Wenzhi He et.al.|[2612.40948v1](http://arxiv.org/abs/2612.40948v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40948)|
-|**2026-12-24**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v1](http://arxiv.org/abs/2612.40796v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40796)|
+|**2026-12-24**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v1](http://arxiv.org/abs/2612.40796v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.40796)|
 |**2026-12-24**|**GRAM: Geometric Relational Action Model for Robotic Manipulation**|Yingji Zhong et.al.|[2612.40603v1](http://arxiv.org/abs/2612.40603v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40603)|
 |**2026-12-24**|**EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation**|Zhian Su et.al.|[2612.40587v1](http://arxiv.org/abs/2612.40587v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40587)|
 |**2026-12-24**|**SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models**|Bo Yin et.al.|[2612.40558v1](http://arxiv.org/abs/2612.40558v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40558)|
-|**2026-12-24**|**Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving**|Xin Li et.al.|[2612.40282v1](http://arxiv.org/abs/2612.40282v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40282)|
+|**2026-12-24**|**Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving**|Xin Li et.al.|[2612.40282v1](http://arxiv.org/abs/2612.40282v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.40282)|
 |**2026-12-23**|**What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing**|Xinyuan Liu et.al.|[2612.39999v1](http://arxiv.org/abs/2612.39999v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.39999)|
 |**2026-12-23**|**MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking**|Qiulin Ding et.al.|[2612.39048v1](http://arxiv.org/abs/2612.39048v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.39048)|
 |**2026-12-23**|**NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency**|Youngjin Hong et.al.|[2612.38437v1](http://arxiv.org/abs/2612.38437v1)|[link](https://github.com/Hongyoungjin/nudge)|[αX↑1](https://alphaxiv.org/abs/2612.38437)|
@@ -31,8 +31,8 @@
 |**2026-12-21**|**Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge**|Huawei Noah EAI Team et.al.|[2612.35965v1](http://arxiv.org/abs/2612.35965v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35965)|
 |**2026-12-21**|**RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs**|Bimal Thapa Magar et.al.|[2612.35707v1](http://arxiv.org/abs/2612.35707v1)|[link](https://github.com/bimalmagar10/rt-glance)|[αX↑0](https://alphaxiv.org/abs/2612.35707)|
 |**2026-12-21**|**CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models**|Qipeng Liu et.al.|[2612.35237v1](http://arxiv.org/abs/2612.35237v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35237)|
-|**2026-12-21**|**DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision**|Yonghao Wang et.al.|[2612.35193v1](http://arxiv.org/abs/2612.35193v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.35193)|
-|**2026-12-21**|**When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models**|Xutao Wen et.al.|[2612.35168v1](http://arxiv.org/abs/2612.35168v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.35168)|
+|**2026-12-21**|**DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision**|Yonghao Wang et.al.|[2612.35193v1](http://arxiv.org/abs/2612.35193v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.35193)|
+|**2026-12-21**|**When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models**|Xutao Wen et.al.|[2612.35168v1](http://arxiv.org/abs/2612.35168v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.35168)|
 |**2026-12-21**|**DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies**|Qiyu Sun et.al.|[2612.35065v1](http://arxiv.org/abs/2612.35065v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.35065)|
 |**2026-12-21**|**When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor**|Zhenghan Song et.al.|[2612.34519v1](http://arxiv.org/abs/2612.34519v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34519)|
 |**2026-12-21**|**QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment**|Zheyu Lin et.al.|[2612.34418v1](http://arxiv.org/abs/2612.34418v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34418)|

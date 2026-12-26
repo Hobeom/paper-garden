@@ -1,6 +1,6 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.25
+### Updated on 2026.12.26
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -19,7 +19,7 @@
 |**2026-12-23**|**ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation**|Seungtae Hong et.al.|[2612.38133v1](http://arxiv.org/abs/2612.38133v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38133)|
 |**2026-12-23**|**VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning**|Anjali Parashar et.al.|[2612.38122v1](http://arxiv.org/abs/2612.38122v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38122)|
 |**2026-12-22**|**Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making**|Ali Salamati et.al.|[2612.37891v1](http://arxiv.org/abs/2612.37891v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37891)|
-|**2026-12-22**|**CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication**|Bo Wu et.al.|[2612.37560v1](http://arxiv.org/abs/2612.37560v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37560)|
+|**2026-12-22**|**CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication**|Bo Wu et.al.|[2612.37560v1](http://arxiv.org/abs/2612.37560v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.37560)|
 |**2026-12-22**|**Multimodal Unstructured Drive (MUDrive)**|Tim Ross et.al.|[2612.37446v1](http://arxiv.org/abs/2612.37446v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37446)|
 |**2026-12-22**|**Multi-BF: Multi-candidate Beyond-View Vectorized Map Generation**|Clara Gomez et.al.|[2612.37314v1](http://arxiv.org/abs/2612.37314v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37314)|
 |**2026-12-22**|**Situating Memory for Embodied Navigation**|Zhaocheng Li et.al.|[2612.37020v1](http://arxiv.org/abs/2612.37020v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37020)|
@@ -37,7 +37,7 @@
 |**2026-12-21**|**A Recursive Self-Improving Harness for Training-Free Generalist Navigation**|Zeyu Jiang et.al.|[2612.34244v1](http://arxiv.org/abs/2612.34244v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34244)|
 |**2026-12-21**|**Stable but Wrong: Revisiting Flow Matching Uncertainty in Autonomous Driving**|Zhiguo Zhao et.al.|[2612.34088v1](http://arxiv.org/abs/2612.34088v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34088)|
 |**2026-12-21**|**Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN**|Weitao An et.al.|[2612.33969v1](http://arxiv.org/abs/2612.33969v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33969)|
-|**2026-12-20**|**Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection**|Junhao Xu et.al.|[2612.33297v1](http://arxiv.org/abs/2612.33297v1)|[link](https://github.com/Xu2729/BSAT)|[αX↑0](https://alphaxiv.org/abs/2612.33297)|
+|**2026-12-20**|**Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection**|Junhao Xu et.al.|[2612.33297v1](http://arxiv.org/abs/2612.33297v1)|[link](https://github.com/Xu2729/BSAT)|[αX↑1](https://alphaxiv.org/abs/2612.33297)|
 |**2026-12-20**|**Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution**|Shizhuang Wang et.al.|[2612.33196v1](http://arxiv.org/abs/2612.33196v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33196)|
 |**2026-12-19**|**Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References**|Jiahe Cui et.al.|[2612.32457v1](http://arxiv.org/abs/2612.32457v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32457)|
 |**2026-12-19**|**TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation**|Jie Qiu et.al.|[2612.32189v1](http://arxiv.org/abs/2612.32189v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32189)|
@@ -53,7 +53,7 @@
 |**2026-12-18**|**WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents**|Yang Zhou et.al.|[2612.30215v1](http://arxiv.org/abs/2612.30215v1)|[link](https://github.com/ZYT-AIM/WorldWalker)|[🤗👍7](https://huggingface.co/papers/2612.30215) [αX↑0](https://alphaxiv.org/abs/2612.30215)|
 |**2026-12-18**|**R $^2$ -VLA: From Post-training to Representation Repair for Driving VLAs**|Tian Zhang et.al.|[2612.30211v1](http://arxiv.org/abs/2612.30211v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.30211)|
 |**2026-12-18**|**SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation**|Jiyoon Kim et.al.|[2612.30118v1](http://arxiv.org/abs/2612.30118v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30118)|
-|**2026-12-18**|**DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction**|Jia Zhou et.al.|[2612.30103v1](http://arxiv.org/abs/2612.30103v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30103)|
+|**2026-12-18**|**DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction**|Jia Zhou et.al.|[2612.30103v1](http://arxiv.org/abs/2612.30103v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.30103)|
 |**2026-12-18**|**ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving**|Xiaohan Zhang et.al.|[2612.29987v1](http://arxiv.org/abs/2612.29987v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.29987)|
 |**2026-12-18**|**Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation**|Hansheng Liang et.al.|[2612.29957v1](http://arxiv.org/abs/2612.29957v1)|[link](https://github.com/Haidarshow/Canvas-VLN)|[αX↑0](https://alphaxiv.org/abs/2612.29957)|
 |**2026-12-18**|**HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems**|Ziyue Wang et.al.|[2612.29948v1](http://arxiv.org/abs/2612.29948v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.29948)|
@@ -62,7 +62,7 @@
 |**2026-12-17**|**Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving**|Yuxiao Chen et.al.|[2612.29249v1](http://arxiv.org/abs/2612.29249v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.29249)|
 |**2026-12-23**|**Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction**|Shilong Zou et.al.|[2612.28983v2](http://arxiv.org/abs/2612.28983v2)|[link](https://github.com/Open-X-Humanoid/Pelican-Sim2.0)|[🤗👍14](https://huggingface.co/papers/2612.28983) [αX↑0](https://alphaxiv.org/abs/2612.28983)|
 |**2026-12-20**|**FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation**|Tengteng Zhu et.al.|[2612.28974v2](http://arxiv.org/abs/2612.28974v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.28974)|
-|**2026-12-17**|**Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking**|Theo Zimmermann et.al.|[2612.28607v1](http://arxiv.org/abs/2612.28607v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.28607)|
+|**2026-12-17**|**Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking**|Theo Zimmermann et.al.|[2612.28607v1](http://arxiv.org/abs/2612.28607v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.28607)|
 |**2026-12-17**|**GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving**|Jinlong Wang et.al.|[2612.28461v1](http://arxiv.org/abs/2612.28461v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28461)|
 |**2026-12-17**|**UniPLM: Unified Physical Language Model for Autonomous Driving**|Weixuan Qiao et.al.|[2612.28074v1](http://arxiv.org/abs/2612.28074v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28074)|
 |**2026-12-16**|**FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving**|Mona Mirzaie et.al.|[2612.27577v1](http://arxiv.org/abs/2612.27577v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27577)|
@@ -637,6 +637,7 @@
 |**2026-05-10**|**DriveFuture: Future-Aware Latent World Models for Autonomous Driving**|Yufeng Hong et.al.|[2605.09701v1](http://arxiv.org/abs/2605.09701v1)|null|[αX↑27](https://alphaxiv.org/abs/2605.09701)|
 |**2026-10-15**|**PathPainter: Transferring the Generalization Ability of Image Generation Models to Embodied Navigation**|Yijin Wang et.al.|[2605.07496v3](http://arxiv.org/abs/2605.07496v3)|null|[αX↑12](https://alphaxiv.org/abs/2605.07496)|
 |**2026-05-06**|**CRAFT: Counterfactual-to-Interactive Reinforcement Fine-Tuning for Driving Policies**|Keyu Chen et.al.|[2605.04470v1](http://arxiv.org/abs/2605.04470v1)|[link](https://github.com/CurryChen77/CraftPolicy)|[αX↑15](https://alphaxiv.org/abs/2605.04470)|
+|**2026-05-05**|**X-Cache: Cross-Chunk Block Caching for Few-Step Autoregressive World Models Inference**|Yixiao Zeng et.al.|[2604.20289v2](http://arxiv.org/abs/2604.20289v2)|null|[αX↑36](https://alphaxiv.org/abs/2604.20289)|
 |**2026-05-08**|**Xiaomi OneVL: One-Step Latent Reasoning and Planning with Vision-Language Explanation**|Jinghui Lu et.al.|[2604.18486v3](http://arxiv.org/abs/2604.18486v3)|[link](https://github.com/xiaomi-research/onevl)|[🤗👍94](https://huggingface.co/papers/2604.18486) [αX↑131](https://alphaxiv.org/abs/2604.18486)|
 |**2026-06-23**|**Dual-Anchoring: Addressing State Drift in Vision-Language Navigation**|Kangyi Wu et.al.|[2604.17473v4](http://arxiv.org/abs/2604.17473v4)|null|[αX↑9](https://alphaxiv.org/abs/2604.17473)|
 |**2026-04-17**|**FineCog-Nav: Integrating Fine-grained Cognitive Modules for Zero-shot Multimodal UAV Navigation**|Dian Shao et.al.|[2604.16298v1](http://arxiv.org/abs/2604.16298v1)|[link](https://github.com/SmartDianLab/FineCogNav)|[αX↑9](https://alphaxiv.org/abs/2604.16298)|

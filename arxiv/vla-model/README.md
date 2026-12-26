@@ -1,6 +1,6 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.25
+### Updated on 2026.12.26
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@
 |**2026-12-22**|**Learning to Generalize across Visual Domains for Vision-Language-Action Models**|Haoyu Zhang et.al.|[2612.37227v1](http://arxiv.org/abs/2612.37227v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37227)|
 |**2026-12-22**|**InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification**|Wei Yao et.al.|[2612.37219v1](http://arxiv.org/abs/2612.37219v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37219)|
 |**2026-12-22**|**ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning**|Yuxuan Xiao et.al.|[2612.37085v1](http://arxiv.org/abs/2612.37085v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.37085)|
-|**2026-12-22**|**Parallelizing Flows for One-Pass Action Generation**|Kangye Ji et.al.|[2612.37079v1](http://arxiv.org/abs/2612.37079v1)|[link](https://github.com/ky-ji/OneFlow)|[🤗👍94](https://huggingface.co/papers/2612.37079) [αX↑2](https://alphaxiv.org/abs/2612.37079)|
+|**2026-12-22**|**Parallelizing Flows for One-Pass Action Generation**|Kangye Ji et.al.|[2612.37079v1](http://arxiv.org/abs/2612.37079v1)|[link](https://github.com/ky-ji/OneFlow)|[🤗👍94](https://huggingface.co/papers/2612.37079) [αX↑5](https://alphaxiv.org/abs/2612.37079)|
 |**2026-12-22**|**Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation**|Shamoun Gergi et.al.|[2612.36909v1](http://arxiv.org/abs/2612.36909v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36909)|
 |**2026-12-22**|**Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models**|Mateo Andrés Valcárcel Ríos et.al.|[2612.36454v1](http://arxiv.org/abs/2612.36454v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36454)|
 |**2026-12-22**|**Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs**|TRI Raiden Team et.al.|[2612.36361v1](http://arxiv.org/abs/2612.36361v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36361)|
@@ -67,14 +67,14 @@
 |**2026-12-17**|**Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?**|Shayok Bagchi et.al.|[2612.29585v1](http://arxiv.org/abs/2612.29585v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29585)|
 |**2026-12-17**|**STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models**|Youssef Ghallab et.al.|[2612.29539v1](http://arxiv.org/abs/2612.29539v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29539)|
 |**2026-12-17**|**Hyper-Dynamic Robot Manipulation**|Zhenyang Feng et.al.|[2612.29536v1](http://arxiv.org/abs/2612.29536v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.29536)|
-|**2026-12-19**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Yan Huang et.al.|[2612.29351v2](http://arxiv.org/abs/2612.29351v2)|null|[αX↑6](https://alphaxiv.org/abs/2612.29351)|
-|**2026-12-17**|**DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising**|Yuanhao Guo et.al.|[2612.29037v1](http://arxiv.org/abs/2612.29037v1)|[link](https://github.com/iPPLab/DirectAct)|[🤗👍21](https://huggingface.co/papers/2612.29037) [αX↑8](https://alphaxiv.org/abs/2612.29037)|
+|**2026-12-19**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Yan Huang et.al.|[2612.29351v2](http://arxiv.org/abs/2612.29351v2)|null|[αX↑8](https://alphaxiv.org/abs/2612.29351)|
+|**2026-12-17**|**DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising**|Yuanhao Guo et.al.|[2612.29037v1](http://arxiv.org/abs/2612.29037v1)|[link](https://github.com/iPPLab/DirectAct)|[🤗👍21](https://huggingface.co/papers/2612.29037) [αX↑10](https://alphaxiv.org/abs/2612.29037)|
 |**2026-12-17**|**ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation**|Linqi Han et.al.|[2612.28978v1](http://arxiv.org/abs/2612.28978v1)|[link](https://github.com/Linqi-Han/ForceLab)|[αX↑0](https://alphaxiv.org/abs/2612.28978)|
 |**2026-12-20**|**Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals**|Shuai Shao et.al.|[2612.28606v2](http://arxiv.org/abs/2612.28606v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.28606)|
 |**2026-12-17**|**GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?**|Wenhui Huang et.al.|[2612.28344v1](http://arxiv.org/abs/2612.28344v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.28344)|
 |**2026-12-17**|**Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference**|Whoi Ree Ha et.al.|[2612.28082v1](http://arxiv.org/abs/2612.28082v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.28082)|
 |**2026-12-22**|**Improving Generalist Policies via Contrastive Flow at Test-Time**|Dwip Dalal et.al.|[2612.27445v2](http://arxiv.org/abs/2612.27445v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.27445)|
-|**2026-12-16**|**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**|Jin Hyeon Kim et.al.|[2612.27404v1](http://arxiv.org/abs/2612.27404v1)|[link](https://github.com/worv-ai/COOK-E)|[🤗👍50](https://huggingface.co/papers/2612.27404) [αX↑6](https://alphaxiv.org/abs/2612.27404)|
+|**2026-12-16**|**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**|Jin Hyeon Kim et.al.|[2612.27404v1](http://arxiv.org/abs/2612.27404v1)|[link](https://github.com/worv-ai/COOK-E)|[🤗👍50](https://huggingface.co/papers/2612.27404) [αX↑7](https://alphaxiv.org/abs/2612.27404)|
 |**2026-12-16**|**ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation**|Naman Shah et.al.|[2612.27334v1](http://arxiv.org/abs/2612.27334v1)|[link](https://github.com/allenai/ToyBlocks)|[αX↑1](https://alphaxiv.org/abs/2612.27334)|
 |**2026-12-16**|**Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation**|Xingping Chen et.al.|[2612.26742v1](http://arxiv.org/abs/2612.26742v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26742)|
 |**2026-12-16**|**EffectVLA: Grounding Action Representations through Effect Prediction**|Menglin Zou et.al.|[2612.25986v1](http://arxiv.org/abs/2612.25986v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.25986)|

@@ -1,9 +1,25 @@
 ## Robot Manipulation
 
-### Updated on 2026.12.29
+### Updated on 2026.12.30
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-29**|**MixWorld: Sim-and-Real Co-Training for Robotic World Models**|Lei Huang et.al.|[2612.47093v1](http://arxiv.org/abs/2612.47093v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47093)|
+|**2026-12-29**|**Unlocking reliable dexterous manipulation from real-world online learning through a soft hand**|Longyan Wu et.al.|[2612.47051v1](http://arxiv.org/abs/2612.47051v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47051)|
+|**2026-12-29**|**RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents**|Zixing Lei et.al.|[2612.46910v1](http://arxiv.org/abs/2612.46910v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46910)|
+|**2026-12-29**|**DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding**|Yanyan Zhang et.al.|[2612.46521v1](http://arxiv.org/abs/2612.46521v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46521)|
+|**2026-12-29**|**Deixis: Following Counterfactual Robot Instructions through Two Points**|Zijie Jin et.al.|[2612.46275v1](http://arxiv.org/abs/2612.46275v1)|[link](https://github.com/jinzijie-bupt/Deixis)|[αX↑0](https://alphaxiv.org/abs/2612.46275)|
+|**2026-12-29**|**Code-Guided Policy Learning**|Yaoyutong Shen et.al.|[2612.46251v1](http://arxiv.org/abs/2612.46251v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46251)|
+|**2026-12-29**|**RoBOReL: Bayes Optimal Offline Meta Reinforcement Learning for Robotic Manipulation**|Adi Levy et.al.|[2612.46184v1](http://arxiv.org/abs/2612.46184v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46184)|
+|**2026-12-29**|**On Relational Contact Grounding for Visual Robotic Manipulation from Play**|Adam T. Müller et.al.|[2612.46151v1](http://arxiv.org/abs/2612.46151v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46151)|
+|**2026-12-29**|**V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming**|Haochen Liu et.al.|[2612.46069v1](http://arxiv.org/abs/2612.46069v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46069)|
+|**2026-12-29**|**TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation**|Shilin Zhu et.al.|[2612.46047v1](http://arxiv.org/abs/2612.46047v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46047)|
+|**2026-12-29**|**Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation**|Yuqi Hu et.al.|[2612.46016v1](http://arxiv.org/abs/2612.46016v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46016)|
+|**2026-12-29**|**Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies**|Tong Wang et.al.|[2612.45862v1](http://arxiv.org/abs/2612.45862v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45862)|
+|**2026-12-29**|**LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining**|Guozhong Luo et.al.|[2612.45830v1](http://arxiv.org/abs/2612.45830v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45830)|
+|**2026-12-28**|**Can Large Language Models Directly Construct Neural Robot Policies?**|Qian Ye et.al.|[2612.45610v1](http://arxiv.org/abs/2612.45610v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45610)|
+|**2026-12-28**|**Agentic Interactive Real-to-Sim for Robotic Manipulation**|Jiaxin Yang et.al.|[2612.45572v1](http://arxiv.org/abs/2612.45572v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45572)|
+|**2026-12-28**|**Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin**|Simon Cowling et.al.|[2612.45470v1](http://arxiv.org/abs/2612.45470v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45470)|
 |**2026-12-28**|**Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation**|Yu-Yang Sheng et.al.|[2612.45387v1](http://arxiv.org/abs/2612.45387v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45387)|
 |**2026-12-28**|**ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation**|Yumin Liu et.al.|[2612.45318v1](http://arxiv.org/abs/2612.45318v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45318)|
 |**2026-12-28**|**Comparative Performance Analysis of Classical and AI-Based Launch Adapter Ring Detection for Robotic On-Orbit Servicing**|Kirimamuni Supuni Kaveendya et.al.|[2612.45295v1](http://arxiv.org/abs/2612.45295v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45295)|
@@ -52,7 +68,7 @@
 |**2026-12-24**|**ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies**|Sooyoung Kim et.al.|[2612.41434v1](http://arxiv.org/abs/2612.41434v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.41434)|
 |**2026-12-24**|**GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents**|Yuanshuai Li et.al.|[2612.41331v1](http://arxiv.org/abs/2612.41331v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.41331)|
 |**2026-12-24**|**A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept**|Ashan M. Kariyapperuma et.al.|[2612.41306v1](http://arxiv.org/abs/2612.41306v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41306)|
-|**2026-12-24**|**YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations**|Minghua Liu et.al.|[2612.41243v1](http://arxiv.org/abs/2612.41243v1)|[link](https://github.com/ForgeAI-Robotics/YanLing)|[αX↑0](https://alphaxiv.org/abs/2612.41243)|
+|**2026-12-24**|**YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations**|Minghua Liu et.al.|[2612.41243v1](http://arxiv.org/abs/2612.41243v1)|[link](https://github.com/ForgeAI-Robotics/YanLing)|[αX↑1](https://alphaxiv.org/abs/2612.41243)|
 |**2026-12-24**|**AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation**|Haoyin Fan et.al.|[2612.41209v1](http://arxiv.org/abs/2612.41209v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41209)|
 |**2026-12-24**|**When Should Robot-Use Agents Forget?**|Yi Zhang et.al.|[2612.41181v1](http://arxiv.org/abs/2612.41181v1)|[link](https://github.com/yikise/RUA-Forget)|[αX↑0](https://alphaxiv.org/abs/2612.41181)|
 |**2026-12-24**|**COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback**|Xing Liu et.al.|[2612.41132v1](http://arxiv.org/abs/2612.41132v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.41132)|

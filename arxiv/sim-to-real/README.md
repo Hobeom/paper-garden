@@ -1,9 +1,18 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.29
+### Updated on 2026.12.30
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-29**|**MixWorld: Sim-and-Real Co-Training for Robotic World Models**|Lei Huang et.al.|[2612.47093v1](http://arxiv.org/abs/2612.47093v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47093)|
+|**2026-12-28**|**First-order propagation of subspace-induced uncertainty in parameter estimation using stochastic reduced-order models for linear steady and transient problems**|Hyeonbin Moon et.al.|[2612.46962v1](http://arxiv.org/abs/2612.46962v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46962)|
+|**2026-12-29**|**Code-Guided Policy Learning**|Yaoyutong Shen et.al.|[2612.46251v1](http://arxiv.org/abs/2612.46251v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46251)|
+|**2026-12-29**|**Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement**|Hanjiang Hu et.al.|[2612.46234v1](http://arxiv.org/abs/2612.46234v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46234)|
+|**2026-12-29**|**Adaptive operator inference via transport of learned dynamics across evolving subspaces**|Amirpasha Hedayat et.al.|[2612.45835v1](http://arxiv.org/abs/2612.45835v1)|[link](https://github.com/APHedayat/adaptive-opinf)|[αX↑0](https://alphaxiv.org/abs/2612.45835)|
+|**2026-12-28**|**EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots**|Masato Kobayashi et.al.|[2612.45594v1](http://arxiv.org/abs/2612.45594v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45594)|
+|**2026-12-28**|**Agentic Interactive Real-to-Sim for Robotic Manipulation**|Jiaxin Yang et.al.|[2612.45572v1](http://arxiv.org/abs/2612.45572v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45572)|
+|**2026-12-28**|**An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study**|Johannes Ringwald et.al.|[2612.45486v1](http://arxiv.org/abs/2612.45486v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45486)|
+|**2026-12-28**|**Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin**|Simon Cowling et.al.|[2612.45470v1](http://arxiv.org/abs/2612.45470v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45470)|
 |**2026-12-28**|**Gamification Is All You Need**|Bill X. Huang et.al.|[2612.45075v1](http://arxiv.org/abs/2612.45075v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45075)|
 |**2026-12-28**|**Physical Gym: Co-designing computation and control for physical systems**|Kairui Feng et.al.|[2612.44726v1](http://arxiv.org/abs/2612.44726v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44726)|
 |**2026-12-28**|**BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence**|Pengyu Mo et.al.|[2612.44088v1](http://arxiv.org/abs/2612.44088v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44088)|
@@ -42,10 +51,10 @@
 |**2026-12-21**|**From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins**|Eric Guiffo Kaigom et.al.|[2612.35342v1](http://arxiv.org/abs/2612.35342v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35342)|
 |**2026-12-21**|**RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies**|Andrea Protopapa et.al.|[2612.34831v1](http://arxiv.org/abs/2612.34831v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34831)|
 |**2026-12-21**|**Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation**|Xiangzhu Kong et.al.|[2612.34667v1](http://arxiv.org/abs/2612.34667v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34667)|
-|**2026-12-21**|**CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation**|Yongwei Chen et.al.|[2612.34071v1](http://arxiv.org/abs/2612.34071v1)|[link](https://github.com/cyw-3d/CoSiT)|[🤗👍39](https://huggingface.co/papers/2612.34071) [αX↑2](https://alphaxiv.org/abs/2612.34071)|
+|**2026-12-21**|**CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation**|Yongwei Chen et.al.|[2612.34071v1](http://arxiv.org/abs/2612.34071v1)|[link](https://github.com/cyw-3d/CoSiT)|[🤗👍39](https://huggingface.co/papers/2612.34071) [αX↑4](https://alphaxiv.org/abs/2612.34071)|
 |**2026-12-21**|**Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation**|Jiahang Li et.al.|[2612.33920v1](http://arxiv.org/abs/2612.33920v1)|null|[αX↑8](https://alphaxiv.org/abs/2612.33920)|
 |**2026-12-20**|**Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation**|Joel Janek Dabrowski et.al.|[2612.33648v1](http://arxiv.org/abs/2612.33648v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33648)|
-|**2026-12-28**|**Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation**|Kaifeng Zheng et.al.|[2612.33436v2](http://arxiv.org/abs/2612.33436v2)|[link](https://github.com/OpenManiHub/Demo2Eval)|[αX↑2](https://alphaxiv.org/abs/2612.33436)|
+|**2026-12-28**|**Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation**|Kaifeng Zheng et.al.|[2612.33436v2](http://arxiv.org/abs/2612.33436v2)|[link](https://github.com/OpenManiHub/Demo2Eval)|[αX↑3](https://alphaxiv.org/abs/2612.33436)|
 |**2026-12-20**|**Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation**|Constant Roux et.al.|[2612.33252v1](http://arxiv.org/abs/2612.33252v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.33252)|
 |**2026-12-22**|**Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation**|Yu Chan et.al.|[2612.32909v2](http://arxiv.org/abs/2612.32909v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.32909)|
 |**2026-12-19**|**DANCER: Learning Agile Visual Flight through Clutter**|Xin Guan et.al.|[2612.32090v1](http://arxiv.org/abs/2612.32090v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32090)|

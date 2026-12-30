@@ -1,9 +1,15 @@
 ## Physical AI
 
-### Updated on 2026.12.29
+### Updated on 2026.12.30
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-29**|**Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI**|Hiroki Ishizuka et.al.|[2612.46877v1](http://arxiv.org/abs/2612.46877v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46877)|
+|**2026-12-29**|**BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications**|Dahui Gao et.al.|[2612.46224v1](http://arxiv.org/abs/2612.46224v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.46224)|
+|**2026-12-29**|**HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes**|Zhuowen Yin et.al.|[2612.46049v1](http://arxiv.org/abs/2612.46049v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46049)|
+|**2026-12-29**|**One Action Protocol for All Robots**|Fengxiaoxiao Li et.al.|[2612.45982v1](http://arxiv.org/abs/2612.45982v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45982)|
+|**2026-12-29**|**ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay**|Yilu Sun et.al.|[2612.45857v1](http://arxiv.org/abs/2612.45857v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45857)|
+|**2026-12-29**|**Capacity Limits of Embodied Communication via Coherent Sensing**|Runxin Zhang et.al.|[2612.45809v1](http://arxiv.org/abs/2612.45809v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45809)|
 |**2026-12-28**|**$η_0$ -RL Towards General Embodied Intelligence**|OpenETA Team et.al.|[2612.45317v1](http://arxiv.org/abs/2612.45317v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45317)|
 |**2026-12-28**|**AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control**|AI2 Robotics XLab Team et.al.|[2612.45040v1](http://arxiv.org/abs/2612.45040v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45040)|
 |**2026-12-28**|**Motion Retargeting for Physical AI: The Data Translation Layer from Biological Motion to Robot Skill**|Chengxu Zhou et.al.|[2612.44714v1](http://arxiv.org/abs/2612.44714v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44714)|
@@ -33,7 +39,7 @@
 |**2026-12-23**|**Blink: Efficient Egocentric Video Labeling for Robot Foundation Models**|Runyu Lu et.al.|[2612.40092v1](http://arxiv.org/abs/2612.40092v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40092)|
 |**2026-12-23**|**Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space**|Wanshui Gan et.al.|[2612.39846v1](http://arxiv.org/abs/2612.39846v1)|null|[🤗👍10](https://huggingface.co/papers/2612.39846) [αX↑1](https://alphaxiv.org/abs/2612.39846)|
 |**2026-12-23**|**Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos**|Junlin He et.al.|[2612.39166v1](http://arxiv.org/abs/2612.39166v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.39166)|
-|**2026-12-23**|**LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence**|Yin Xie et.al.|[2612.38897v1](http://arxiv.org/abs/2612.38897v1)|[link](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)|[🤗👍33](https://huggingface.co/papers/2612.38897) [αX↑14](https://alphaxiv.org/abs/2612.38897)|
+|**2026-12-23**|**LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence**|Yin Xie et.al.|[2612.38897v1](http://arxiv.org/abs/2612.38897v1)|[link](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)|[🤗👍33](https://huggingface.co/papers/2612.38897) [αX↑18](https://alphaxiv.org/abs/2612.38897)|
 |**2026-12-23**|**Agent-Guided Reinforcement Learning for Robot Policy Improvement**|Weijun Dong et.al.|[2612.38679v1](http://arxiv.org/abs/2612.38679v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.38679)|
 |**2026-12-23**|**Not Your Average Joe: Role-Guided Robot Acclimation at Deployment**|Jadelynn Dao et.al.|[2612.38641v1](http://arxiv.org/abs/2612.38641v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38641)|
 |**2026-12-23**|**RISE: Reconstructing Interactive 3D Scene from a Single Image**|Xiaocong Zeng et.al.|[2612.38588v1](http://arxiv.org/abs/2612.38588v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.38588)|
@@ -47,7 +53,7 @@
 |**2026-12-21**|**STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models**|Iván del Pino et.al.|[2612.35226v1](http://arxiv.org/abs/2612.35226v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35226)|
 |**2026-12-21**|**SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation**|Pengteng Li et.al.|[2612.35137v1](http://arxiv.org/abs/2612.35137v1)|[link](https://github.com/inclusionAI/qsafe)|[αX↑4](https://alphaxiv.org/abs/2612.35137)|
 |**2026-12-21**|**Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management**|Sihoo Yoon et.al.|[2612.35051v1](http://arxiv.org/abs/2612.35051v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35051)|
-|**2026-12-21**|**Measuring progress in embodied AI for autonomous scientific experimentation**|Yuming Fu et.al.|[2612.35038v1](http://arxiv.org/abs/2612.35038v1)|[link](https://github.com/CSU-JPG/LabAtlas)|[🤗👍9](https://huggingface.co/papers/2612.35038) [αX↑1](https://alphaxiv.org/abs/2612.35038)|
+|**2026-12-21**|**Measuring progress in embodied AI for autonomous scientific experimentation**|Yuming Fu et.al.|[2612.35038v1](http://arxiv.org/abs/2612.35038v1)|[link](https://github.com/CSU-JPG/LabAtlas)|[🤗👍9](https://huggingface.co/papers/2612.35038) [αX↑2](https://alphaxiv.org/abs/2612.35038)|
 |**2026-12-21**|**Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference**|Siddhant Ray et.al.|[2612.35034v1](http://arxiv.org/abs/2612.35034v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35034)|
 |**2026-12-21**|**PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots**|Yuchen Wang et.al.|[2612.34892v1](http://arxiv.org/abs/2612.34892v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.34892)|
 |**2026-12-21**|**Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment**|Yongzheng Lai et.al.|[2612.34431v1](http://arxiv.org/abs/2612.34431v1)|[link](https://github.com/unisis-lab/unisis)|[αX↑0](https://alphaxiv.org/abs/2612.34431)|
@@ -68,7 +74,7 @@
 |**2026-12-17**|**WAMology: What Matters in World Action Modeling**|Elie Aljalbout et.al.|[2612.29375v1](http://arxiv.org/abs/2612.29375v1)|null|[🤗👍1](https://huggingface.co/papers/2612.29375) [αX↑43](https://alphaxiv.org/abs/2612.29375)|
 |**2026-12-17**|**Flow Policy Optimization with Steerable Editing**|Wenkai Guo et.al.|[2612.29330v1](http://arxiv.org/abs/2612.29330v1)|null|[αX↑14](https://alphaxiv.org/abs/2612.29330)|
 |**2026-12-26**|**Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction**|Shilong Zou et.al.|[2612.28983v3](http://arxiv.org/abs/2612.28983v3)|[link](https://github.com/Open-X-Humanoid/Pelican-Sim2.0)|[🤗👍14](https://huggingface.co/papers/2612.28983) [αX↑0](https://alphaxiv.org/abs/2612.28983)|
-|**2026-12-17**|**Native-RUA: Learning to Use Robots Beyond Action Policies**|Zidong Wang et.al.|[2612.28879v1](http://arxiv.org/abs/2612.28879v1)|[link](https://github.com/WZDTHU/NativeRUA)|[🤗👍22](https://huggingface.co/papers/2612.28879) [αX↑81](https://alphaxiv.org/abs/2612.28879)|
+|**2026-12-17**|**Native-RUA: Learning to Use Robots Beyond Action Policies**|Zidong Wang et.al.|[2612.28879v1](http://arxiv.org/abs/2612.28879v1)|[link](https://github.com/WZDTHU/NativeRUA)|[🤗👍22](https://huggingface.co/papers/2612.28879) [αX↑83](https://alphaxiv.org/abs/2612.28879)|
 |**2026-12-17**|**RoboForcing: Streaming Action-Conditioned World Models across Embodiments**|Runjia Qian et.al.|[2612.28590v1](http://arxiv.org/abs/2612.28590v1)|[link](https://github.com/UNIA0735/roboforcing-code)|[🤗👍21](https://huggingface.co/papers/2612.28590) [αX↑11](https://alphaxiv.org/abs/2612.28590)|
 |**2026-12-17**|**Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning**|Zinan Liu et.al.|[2612.28168v1](http://arxiv.org/abs/2612.28168v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28168)|
 |**2026-12-22**|**Improving Generalist Policies via Contrastive Flow at Test-Time**|Dwip Dalal et.al.|[2612.27445v2](http://arxiv.org/abs/2612.27445v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.27445)|

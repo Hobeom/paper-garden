@@ -1,9 +1,15 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.29
+### Updated on 2026.12.30
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-29**|**DriveSys $^2$ : How General-Purpose Agents Share Control with Driving Models**|Zhiliu Liu et.al.|[2612.46665v1](http://arxiv.org/abs/2612.46665v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46665)|
+|**2026-12-29**|**OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving**|Bohan Li et.al.|[2612.46525v1](http://arxiv.org/abs/2612.46525v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46525)|
+|**2026-12-29**|**Event-based Optical Flow Using Spatio-temporal Registration**|Zhichao Li et.al.|[2612.46195v1](http://arxiv.org/abs/2612.46195v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46195)|
+|**2026-12-29**|**SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving**|Xiaoyu Li et.al.|[2612.46121v1](http://arxiv.org/abs/2612.46121v1)|[link](https://github.com/lixiaoyu2000/Simple-AD)|[αX↑0](https://alphaxiv.org/abs/2612.46121)|
+|**2026-12-29**|**Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation**|Yuqi Hu et.al.|[2612.46016v1](http://arxiv.org/abs/2612.46016v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46016)|
+|**2026-12-28**|**Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance**|Amol Harsh et.al.|[2612.45474v1](http://arxiv.org/abs/2612.45474v1)|[link](https://github.com/AmolHarsh/open-world-wm)|[αX↑0](https://alphaxiv.org/abs/2612.45474)|
 |**2026-12-28**|**ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving**|Cheng Chi et.al.|[2612.45081v1](http://arxiv.org/abs/2612.45081v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45081)|
 |**2026-12-28**|**Learning to Drive from the Future, Planning Trajectories in One Forward Pass**|Chengrui Dong et.al.|[2612.45006v1](http://arxiv.org/abs/2612.45006v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45006)|
 |**2026-12-28**|**GeoAct: Queryable Geometric Representations for Autonomous Driving**|Hai Yang et.al.|[2612.44652v1](http://arxiv.org/abs/2612.44652v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44652)|
@@ -12,7 +18,7 @@
 |**2026-12-27**|**DAP-R2: Autoregressive Driving Policies via Reinforcement Learning and Test-Time Reflection**|Bin Zhang et.al.|[2612.43249v1](http://arxiv.org/abs/2612.43249v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43249)|
 |**2026-12-24**|**ReSightDrive:Learning from Privileged Futures and Sample Disagreement in World-Action Models**|Yuhao Su et.al.|[2612.43213v1](http://arxiv.org/abs/2612.43213v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43213)|
 |**2026-12-24**|**DriveTime-R1: Enhancing VLMs for Temporal Grounding in Autonomous Driving Scenarios via Reinforcement Learning with Verifiable Rewards**|Shahin Atakishiyev et.al.|[2612.43208v1](http://arxiv.org/abs/2612.43208v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43208)|
-|**2026-12-23**|**MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving**|Runxi Zhang et.al.|[2612.43201v1](http://arxiv.org/abs/2612.43201v1)|[link](https://github.com/COOWAI/MoEAD)|[αX↑0](https://alphaxiv.org/abs/2612.43201)|
+|**2026-12-29**|**MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving**|Runxi Zhang et.al.|[2612.43201v2](http://arxiv.org/abs/2612.43201v2)|[link](https://github.com/COOWAI/MoEAD)|[αX↑0](https://alphaxiv.org/abs/2612.43201)|
 |**2026-12-26**|**Agentic Iterative Training of Driving Controllers on Imperfect Behaviors**|Yuang Geng et.al.|[2612.42925v1](http://arxiv.org/abs/2612.42925v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42925)|
 |**2026-12-26**|**Unsupervised Vision-Action Misbehavior Detection for Iterative Cleaning of Training Data in Autonomous Driving**|Yuang Geng et.al.|[2612.42905v1](http://arxiv.org/abs/2612.42905v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42905)|
 |**2026-12-26**|**DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving**|Haipeng Liu et.al.|[2612.42869v1](http://arxiv.org/abs/2612.42869v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42869)|

@@ -1,9 +1,19 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.29
+### Updated on 2026.12.30
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-29**|**When and How to Apply Visual Instructions for Vision-Language-Action Models**|Aleksander Wojsz et.al.|[2612.46896v1](http://arxiv.org/abs/2612.46896v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46896)|
+|**2026-12-29**|**Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations**|Mingxi Jiang et.al.|[2612.46774v1](http://arxiv.org/abs/2612.46774v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46774)|
+|**2026-12-29**|**DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding**|Yanyan Zhang et.al.|[2612.46521v1](http://arxiv.org/abs/2612.46521v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46521)|
+|**2026-12-29**|**When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models**|Huawei Ji et.al.|[2612.46477v1](http://arxiv.org/abs/2612.46477v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46477)|
+|**2026-12-29**|**Deixis: Following Counterfactual Robot Instructions through Two Points**|Zijie Jin et.al.|[2612.46275v1](http://arxiv.org/abs/2612.46275v1)|[link](https://github.com/jinzijie-bupt/Deixis)|[αX↑0](https://alphaxiv.org/abs/2612.46275)|
+|**2026-12-29**|**AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving**|Yihuan Wang et.al.|[2612.46243v1](http://arxiv.org/abs/2612.46243v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46243)|
+|**2026-12-29**|**BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications**|Dahui Gao et.al.|[2612.46224v1](http://arxiv.org/abs/2612.46224v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.46224)|
+|**2026-12-29**|**Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation**|Yuqi Hu et.al.|[2612.46016v1](http://arxiv.org/abs/2612.46016v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46016)|
+|**2026-12-28**|**Failure-Driven Flywheel**|Heliang Pu et.al.|[2612.46009v1](http://arxiv.org/abs/2612.46009v1)|[link](https://github.com/ZhengjunSun/synthetic-data-flywheel)|[αX↑0](https://alphaxiv.org/abs/2612.46009)|
+|**2026-12-29**|**LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining**|Guozhong Luo et.al.|[2612.45830v1](http://arxiv.org/abs/2612.45830v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45830)|
 |**2026-12-28**|**PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents**|Chongyu Fan et.al.|[2612.45377v1](http://arxiv.org/abs/2612.45377v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45377)|
 |**2026-12-28**|**CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization**|Guojin Zhong et.al.|[2612.44465v1](http://arxiv.org/abs/2612.44465v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44465)|
 |**2026-12-28**|**XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation**|Guodong Zhang et.al.|[2612.44350v1](http://arxiv.org/abs/2612.44350v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44350)|

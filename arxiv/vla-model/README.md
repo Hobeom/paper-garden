@@ -1,9 +1,16 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.31
+### Updated on 2027.01.01
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-31**|**LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees**|Yoshihiro Sato et.al.|[2612.50728v1](http://arxiv.org/abs/2612.50728v1)|[link](https://github.com/katsushi-ikeuchi/LFO-BTG)|[αX↑0](https://alphaxiv.org/abs/2612.50728)|
+|**2026-12-31**|**SnakeVLA: A Vision-Language-Action Model for Snake Robots**|Yongdong Wang et.al.|[2612.50583v1](http://arxiv.org/abs/2612.50583v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50583)|
+|**2026-12-31**|**FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift**|Jingliang Gu et.al.|[2612.50536v1](http://arxiv.org/abs/2612.50536v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50536)|
+|**2026-12-31**|**Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving**|Parthib Roy et.al.|[2612.49912v1](http://arxiv.org/abs/2612.49912v1)|[link](https://github.com/Mi3-Lab/driving-through-weather)|[αX↑0](https://alphaxiv.org/abs/2612.49912)|
+|**2026-12-31**|**A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision**|Seongjin Yun et.al.|[2612.49644v1](http://arxiv.org/abs/2612.49644v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49644)|
+|**2026-12-30**|**Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control**|Zakaria Lemhaouri et.al.|[2612.49425v1](http://arxiv.org/abs/2612.49425v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49425)|
+|**2026-12-30**|**PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation**|Hongyu Lan et.al.|[2612.49205v1](http://arxiv.org/abs/2612.49205v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49205)|
 |**2026-12-30**|**When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models**|Xiyue Xu et.al.|[2612.48454v1](http://arxiv.org/abs/2612.48454v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48454)|
 |**2026-12-30**|**CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment**|Chang Wu et.al.|[2612.48262v1](http://arxiv.org/abs/2612.48262v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48262)|
 |**2026-12-30**|**Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$**|Raahim Arbaz et.al.|[2612.47722v1](http://arxiv.org/abs/2612.47722v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47722)|
@@ -19,7 +26,7 @@
 |**2026-12-29**|**LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining**|Guozhong Luo et.al.|[2612.45830v1](http://arxiv.org/abs/2612.45830v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45830)|
 |**2026-12-28**|**PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents**|Chongyu Fan et.al.|[2612.45377v1](http://arxiv.org/abs/2612.45377v1)|null|[🤗👍4](https://huggingface.co/papers/2612.45377) [αX↑5](https://alphaxiv.org/abs/2612.45377)|
 |**2026-12-28**|**CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization**|Guojin Zhong et.al.|[2612.44465v1](http://arxiv.org/abs/2612.44465v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.44465)|
-|**2026-12-28**|**XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation**|Guodong Zhang et.al.|[2612.44350v1](http://arxiv.org/abs/2612.44350v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.44350)|
+|**2026-12-31**|**XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation**|Guodong Zhang et.al.|[2612.44350v2](http://arxiv.org/abs/2612.44350v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.44350)|
 |**2026-12-28**|**Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images**|Yechan Seo et.al.|[2612.44319v1](http://arxiv.org/abs/2612.44319v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44319)|
 |**2026-12-28**|**Paidex: Dense Interaction Caption is All You Need**|Primotion Team et.al.|[2612.44304v1](http://arxiv.org/abs/2612.44304v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44304)|
 |**2026-12-27**|**PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps**|Dongyoon Hwang et.al.|[2612.43639v1](http://arxiv.org/abs/2612.43639v1)|[link](https://github.com/DAVIAN-Robotics/PointmapVLA)|[🤗👍2](https://huggingface.co/papers/2612.43639) [αX↑2](https://alphaxiv.org/abs/2612.43639)|
@@ -40,7 +47,7 @@
 |**2026-12-24**|**WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models**|Hankyeol Kim et.al.|[2612.41035v1](http://arxiv.org/abs/2612.41035v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41035)|
 |**2026-12-24**|**$η_0$ : On the Emergence of Robot Use Capabilities in Agentic Models**|Yifei Zhang et.al.|[2612.40976v1](http://arxiv.org/abs/2612.40976v1)|[link](https://github.com/OpenMOSS/OpenETA)|[αX↑2](https://alphaxiv.org/abs/2612.40976)|
 |**2026-12-24**|**SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation**|Wenzhi He et.al.|[2612.40948v1](http://arxiv.org/abs/2612.40948v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.40948)|
-|**2026-12-25**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v2](http://arxiv.org/abs/2612.40796v2)|null|[αX↑15](https://alphaxiv.org/abs/2612.40796)|
+|**2026-12-25**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v2](http://arxiv.org/abs/2612.40796v2)|null|[αX↑16](https://alphaxiv.org/abs/2612.40796)|
 |**2026-12-24**|**GRAM: Geometric Relational Action Model for Robotic Manipulation**|Yingji Zhong et.al.|[2612.40603v1](http://arxiv.org/abs/2612.40603v1)|[link](https://github.com/zhongyingji/gram)|[🤗👍9](https://huggingface.co/papers/2612.40603) [αX↑0](https://alphaxiv.org/abs/2612.40603)|
 |**2026-12-24**|**EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation**|Zhian Su et.al.|[2612.40587v1](http://arxiv.org/abs/2612.40587v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40587)|
 |**2026-12-24**|**SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models**|Bo Yin et.al.|[2612.40558v1](http://arxiv.org/abs/2612.40558v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40558)|
@@ -51,14 +58,14 @@
 |**2026-12-24**|**Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation**|Zhiqi Xia et.al.|[2612.38396v2](http://arxiv.org/abs/2612.38396v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.38396)|
 |**2026-12-22**|**Ordered Action Transport for Generative Robot Policies**|Guanting Ye et.al.|[2612.37738v1](http://arxiv.org/abs/2612.37738v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37738)|
 |**2026-12-22**|**Learning to Generalize across Visual Domains for Vision-Language-Action Models**|Haoyu Zhang et.al.|[2612.37227v1](http://arxiv.org/abs/2612.37227v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37227)|
-|**2026-12-22**|**InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification**|Wei Yao et.al.|[2612.37219v1](http://arxiv.org/abs/2612.37219v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37219)|
+|**2026-12-22**|**InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification**|Wei Yao et.al.|[2612.37219v1](http://arxiv.org/abs/2612.37219v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.37219)|
 |**2026-12-22**|**ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning**|Yuxuan Xiao et.al.|[2612.37085v1](http://arxiv.org/abs/2612.37085v1)|null|[αX↑6](https://alphaxiv.org/abs/2612.37085)|
 |**2026-12-22**|**Parallelizing Flows for One-Pass Action Generation**|Kangye Ji et.al.|[2612.37079v1](http://arxiv.org/abs/2612.37079v1)|[link](https://github.com/ky-ji/OneFlow)|[🤗👍93](https://huggingface.co/papers/2612.37079) [αX↑7](https://alphaxiv.org/abs/2612.37079)|
 |**2026-12-22**|**Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation**|Shamoun Gergi et.al.|[2612.36909v1](http://arxiv.org/abs/2612.36909v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36909)|
 |**2026-12-22**|**Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models**|Mateo Andrés Valcárcel Ríos et.al.|[2612.36454v1](http://arxiv.org/abs/2612.36454v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36454)|
 |**2026-12-22**|**Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs**|TRI Raiden Team et.al.|[2612.36361v1](http://arxiv.org/abs/2612.36361v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.36361)|
 |**2026-12-22**|**PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models**|Aleksandar Krnjaic et.al.|[2612.36206v1](http://arxiv.org/abs/2612.36206v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36206)|
-|**2026-12-22**|**Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting**|Donghwan Kim et.al.|[2612.36153v1](http://arxiv.org/abs/2612.36153v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36153)|
+|**2026-12-22**|**Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting**|Donghwan Kim et.al.|[2612.36153v1](http://arxiv.org/abs/2612.36153v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.36153)|
 |**2026-12-21**|**Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge**|Huawei Noah EAI Team et.al.|[2612.35965v1](http://arxiv.org/abs/2612.35965v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35965)|
 |**2026-12-21**|**RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs**|Bimal Thapa Magar et.al.|[2612.35707v1](http://arxiv.org/abs/2612.35707v1)|[link](https://github.com/bimalmagar10/rt-glance)|[αX↑0](https://alphaxiv.org/abs/2612.35707)|
 |**2026-12-21**|**CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models**|Qipeng Liu et.al.|[2612.35237v1](http://arxiv.org/abs/2612.35237v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.35237)|
@@ -93,7 +100,7 @@
 |**2026-12-18**|**R $^2$ -VLA: From Post-training to Representation Repair for Driving VLAs**|Tian Zhang et.al.|[2612.30211v1](http://arxiv.org/abs/2612.30211v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.30211)|
 |**2026-12-18**|**Harnessing Frontier Models for Closed-Loop Driving**|Rodrigue de Schaetzen et.al.|[2612.30158v1](http://arxiv.org/abs/2612.30158v1)|[link](https://github.com/torc-ai/DriveTutor)|[αX↑1](https://alphaxiv.org/abs/2612.30158)|
 |**2026-12-18**|**RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications**|Hui Li et.al.|[2612.30140v1](http://arxiv.org/abs/2612.30140v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.30140)|
-|**2026-12-18**|**RoLT: Robot Learning with Text**|Zhipeng Cai et.al.|[2612.30082v1](http://arxiv.org/abs/2612.30082v1)|null|[αX↑21](https://alphaxiv.org/abs/2612.30082)|
+|**2026-12-18**|**RoLT: Robot Learning with Text**|Zhipeng Cai et.al.|[2612.30082v1](http://arxiv.org/abs/2612.30082v1)|null|[αX↑22](https://alphaxiv.org/abs/2612.30082)|
 |**2026-12-18**|**TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models**|Chaoyi Liu et.al.|[2612.30045v1](http://arxiv.org/abs/2612.30045v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30045)|
 |**2026-12-17**|**Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?**|Shayok Bagchi et.al.|[2612.29585v1](http://arxiv.org/abs/2612.29585v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29585)|
 |**2026-12-17**|**STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models**|Youssef Ghallab et.al.|[2612.29539v1](http://arxiv.org/abs/2612.29539v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29539)|

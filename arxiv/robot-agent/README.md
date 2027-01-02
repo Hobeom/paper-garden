@@ -1,6 +1,6 @@
 ## Robot & Agent
 
-### Updated on 2027.01.01
+### Updated on 2027.01.02
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
